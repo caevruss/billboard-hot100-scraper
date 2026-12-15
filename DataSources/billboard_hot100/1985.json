@@ -1,1 +1,198 @@
-[]
+[
+  {
+    "year": 1985,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-01-05",
+    "week": "1985-01-05",
+    "song": "Like a Virgin",
+    "artist": "Madonna"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-02-02",
+    "week": "1985-02-02",
+    "song": "I Want to Know What Love Is",
+    "artist": "Foreigner"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-02-16",
+    "week": "1985-02-16",
+    "song": "Careless Whisper",
+    "artist": "Wham! featuring George Michael"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-03-09",
+    "week": "1985-03-09",
+    "song": "Can't Fight This Feeling",
+    "artist": "REO Speedwagon"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-03-30",
+    "week": "1985-03-30",
+    "song": "One More Night",
+    "artist": "Phil Collins"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-04-13",
+    "week": "1985-04-13",
+    "song": "We Are the World",
+    "artist": "USA for Africa"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-05-11",
+    "week": "1985-05-11",
+    "song": "Crazy for You",
+    "artist": "Madonna"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-05-18",
+    "week": "1985-05-18",
+    "song": "Don't You (Forget About Me)",
+    "artist": "Simple Minds"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-05-25",
+    "week": "1985-05-25",
+    "song": "Everything She Wants",
+    "artist": "Wham!"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-06-08",
+    "week": "1985-06-08",
+    "song": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-06-22",
+    "week": "1985-06-22",
+    "song": "Heaven",
+    "artist": "Bryan Adams"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-07-06",
+    "week": "1985-07-06",
+    "song": "Sussudio",
+    "artist": "Phil Collins"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-07-13",
+    "week": "1985-07-13",
+    "song": "A View to a Kill",
+    "artist": "Duran Duran"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-07-27",
+    "week": "1985-07-27",
+    "song": "Everytime You Go Away",
+    "artist": "Paul Young"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-08-03",
+    "week": "1985-08-03",
+    "song": "Shout",
+    "artist": "Tears for Fears"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-08-24",
+    "week": "1985-08-24",
+    "song": "The Power of Love",
+    "artist": "Huey Lewis and the News"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-09-07",
+    "week": "1985-09-07",
+    "song": "St. Elmo's Fire (Man in Motion)",
+    "artist": "John Parr"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-09-21",
+    "week": "1985-09-21",
+    "song": "Money for Nothing",
+    "artist": "Dire Straits"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-10-12",
+    "week": "1985-10-12",
+    "song": "Oh Sheila",
+    "artist": "Ready for the World"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-10-19",
+    "week": "1985-10-19",
+    "song": "Take On Me",
+    "artist": "a-ha"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-10-26",
+    "week": "1985-10-26",
+    "song": "Saving All My Love for You",
+    "artist": "Whitney Houston"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-11-02",
+    "week": "1985-11-02",
+    "song": "Part-Time Lover",
+    "artist": "Stevie Wonder"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-11-09",
+    "week": "1985-11-09",
+    "song": "Miami Vice Theme",
+    "artist": "Jan Hammer"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-11-16",
+    "week": "1985-11-16",
+    "song": "We Built This City",
+    "artist": "Starship"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-11-30",
+    "week": "1985-11-30",
+    "song": "Separate Lives",
+    "artist": "Phil Collins and Marilyn Martin"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-12-07",
+    "week": "1985-12-07",
+    "song": "Broken Wings",
+    "artist": "Mr. Mister"
+  },
+  {
+    "year": 1985,
+    "issue_date": "1985-12-21",
+    "week": "1985-12-21",
+    "song": "Say You, Say Me",
+    "artist": "Lionel Richie"
+  }
+]

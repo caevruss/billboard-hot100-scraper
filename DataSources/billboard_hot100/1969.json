@@ -1,1 +1,128 @@
-[]
+[
+  {
+    "year": 1969,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-01-04",
+    "week": "1969-01-04",
+    "song": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-02-01",
+    "week": "1969-02-01",
+    "song": "Crimson and Clover",
+    "artist": "Tommy James and the Shondells"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-02-15",
+    "week": "1969-02-15",
+    "song": "Everyday People",
+    "artist": "Sly & the Family Stone"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-03-15",
+    "week": "1969-03-15",
+    "song": "Dizzy",
+    "artist": "Tommy Roe"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-04-12",
+    "week": "1969-04-12",
+    "song": "Medley: Aquarius/Let the Sunshine In (The Flesh Failures)",
+    "artist": "The 5th Dimension"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-05-24",
+    "week": "1969-05-24",
+    "song": "Get Back",
+    "artist": "The Beatles with Billy Preston"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-06-28",
+    "week": "1969-06-28",
+    "song": "Love Theme from Romeo and Juliet",
+    "artist": "Henry Mancini"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-07-12",
+    "week": "1969-07-12",
+    "song": "In the Year 2525 (Exordium and Terminus)",
+    "artist": "Zager and Evans"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-08-23",
+    "week": "1969-08-23",
+    "song": "Honky Tonk Women",
+    "artist": "The Rolling Stones"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-09-20",
+    "week": "1969-09-20",
+    "song": "Sugar, Sugar",
+    "artist": "The Archies"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-10-18",
+    "week": "1969-10-18",
+    "song": "I Can't Get Next to You",
+    "artist": "The Temptations"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-11-01",
+    "week": "1969-11-01",
+    "song": "Suspicious Minds",
+    "artist": "Elvis Presley"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-11-08",
+    "week": "1969-11-08",
+    "song": "Wedding Bell Blues",
+    "artist": "The 5th Dimension"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-11-29",
+    "week": "1969-11-29",
+    "song": "Come Together \" / \" Something \" [ b ]",
+    "artist": "The Beatles"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-12-06",
+    "week": "1969-12-06",
+    "song": "Na Na Hey Hey Kiss Him Goodbye",
+    "artist": "Steam"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-12-20",
+    "week": "1969-12-20",
+    "song": "Leaving on a Jet Plane",
+    "artist": "Peter, Paul and Mary"
+  },
+  {
+    "year": 1969,
+    "issue_date": "1969-12-27",
+    "week": "1969-12-27",
+    "song": "Someday We'll Be Together",
+    "artist": "Diana Ross & the Supremes"
+  }
+]

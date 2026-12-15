@@ -1,57 +1,25 @@
 year,issue_date,week,song,artist
-1964,,,,
-1964,1964-01-04,1964-01-04,There! I've Said It Again,Bobby Vinton
-1964,1964-02-01,1964-02-01,I Want to Hold Your Hand,The Beatles
-1964,1964-03-21,1964-03-21,She Loves You,[ 32 ]
-1964,1964-04-04,1964-04-04,Can't Buy Me Love,[ 34 ]
-1964,1964-05-09,1964-05-09,"Hello, Dolly!",Louis Armstrong
-1964,1964-05-16,1964-05-16,My Guy,Mary Wells
-1964,1964-05-30,1964-05-30,Love Me Do,The Beatles
-1964,1964-06-06,1964-06-06,Chapel of Love,The Dixie Cups
-1964,1964-06-27,1964-06-27,A World Without Love,Peter and Gordon
-1964,1964-07-04,1964-07-04,I Get Around,The Beach Boys
-1964,1964-07-18,1964-07-18,Rag Doll,The Four Seasons
-1964,1964-08-01,1964-08-01,A Hard Day's Night,The Beatles
-1964,1964-08-15,1964-08-15,Everybody Loves Somebody,Dean Martin
-1964,1964-08-22,1964-08-22,Where Did Our Love Go,The Supremes
-1964,1964-09-05,1964-09-05,The House of the Rising Sun,The Animals
-1964,1964-09-26,1964-09-26,"Oh, Pretty Woman",Roy Orbison
-1964,1964-10-17,1964-10-17,Do Wah Diddy Diddy,Manfred Mann
-1964,1964-10-31,1964-10-31,Baby Love,The Supremes
-1964,1964-11-28,1964-11-28,Leader of the Pack,The Shangri-Las
-1964,1964-12-05,1964-12-05,Ringo,Lorne Greene
-1964,1964-12-12,1964-12-12,Mr. Lonely,Bobby Vinton
-1964,1964-12-19,1964-12-19,Come See About Me,The Supremes
-1964,1964-12-26,1964-12-26,I Feel Fine,The Beatles
-1965,,,,
-1965,1965-01-02,1965-01-02,I Feel Fine,The Beatles
-1965,1965-01-16,1965-01-16,Come See About Me,The Supremes
-1965,1965-01-23,1965-01-23,Downtown,Petula Clark
-1965,1965-02-06,1965-02-06,You've Lost That Lovin' Feelin,The Righteous Brothers
-1965,1965-02-20,1965-02-20,This Diamond Ring,Gary Lewis & the Playboys
-1965,1965-03-06,1965-03-06,My Girl,The Temptations
-1965,1965-03-13,1965-03-13,Eight Days a Week,The Beatles
-1965,1965-03-27,1965-03-27,Stop! In the Name of Love,The Supremes
-1965,1965-04-10,1965-04-10,I'm Telling You Now,Freddie and the Dreamers
-1965,1965-04-24,1965-04-24,The Game of Love,Wayne Fontana and the Mindbenders
-1965,1965-05-01,1965-05-01,"Mrs. Brown, You've Got a Lovely Daughter",Herman's Hermits
-1965,1965-05-22,1965-05-22,Ticket to Ride,The Beatles
-1965,1965-05-29,1965-05-29,"Help Me, Rhonda",The Beach Boys
-1965,1965-06-12,1965-06-12,Back in My Arms Again,The Supremes
-1965,1965-06-19,1965-06-19,I Can't Help Myself (Sugar Pie Honey Bunch),Four Tops
-1965,1965-06-26,1965-06-26,Mr. Tambourine Man,The Byrds
-1965,1965-07-03,1965-07-03,I Can't Help Myself (Sugar Pie Honey Bunch),Four Tops
-1965,1965-07-10,1965-07-10,(I Can't Get No) Satisfaction,The Rolling Stones
-1965,1965-08-07,1965-08-07,"I'm Henry VIII, I Am",Herman's Hermits
-1965,1965-08-14,1965-08-14,I Got You Babe,Sonny & Cher
-1965,1965-09-04,1965-09-04,Help!,The Beatles
-1965,1965-09-25,1965-09-25,Eve of Destruction,Barry McGuire
-1965,1965-10-02,1965-10-02,Hang On Sloopy,The McCoys
-1965,1965-10-09,1965-10-09,Yesterday,The Beatles
-1965,1965-11-06,1965-11-06,Get Off of My Cloud,The Rolling Stones
-1965,1965-11-20,1965-11-20,I Hear a Symphony,The Supremes
-1965,1965-12-04,1965-12-04,Turn! Turn! Turn! (To Everything There Is a Season),The Byrds
-1965,1965-12-25,1965-12-25,Over and Over,The Dave Clark Five
+1960,,,,
+1960,1960-01-04,1960-01-04,El Paso,Marty Robbins
+1960,1960-01-18,1960-01-18,Running Bear,Johnny Preston
+1960,1960-02-08,1960-02-08,Teen Angel,Mark Dinning
+1960,1960-02-22,1960-02-22,Theme from A Summer Place,Percy Faith and his orchestra
+1960,1960-04-25,1960-04-25,Stuck on You,Elvis Presley
+1960,1960-05-23,1960-05-23,Cathy's Clown,The Everly Brothers
+1960,1960-06-27,1960-06-27,Everybody's Somebody's Fool,Connie Francis
+1960,1960-07-11,1960-07-11,Alley Oop,Hollywood Argyles
+1960,1960-07-18,1960-07-18,I'm Sorry,Brenda Lee
+1960,1960-08-08,1960-08-08,Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini,Brian Hyland
+1960,1960-08-15,1960-08-15,It's Now or Never,Elvis Presley
+1960,1960-09-19,1960-09-19,The Twist,Chubby Checker
+1960,1960-09-26,1960-09-26,My Heart Has a Mind of Its Own,Connie Francis
+1960,1960-10-10,1960-10-10,Mr. Custer,Larry Verne
+1960,1960-10-17,1960-10-17,Save the Last Dance for Me,The Drifters
+1960,1960-10-24,1960-10-24,I Want to Be Wanted,Brenda Lee
+1960,1960-10-31,1960-10-31,Save the Last Dance for Me,The Drifters
+1960,1960-11-14,1960-11-14,Georgia on My Mind,Ray Charles
+1960,1960-11-21,1960-11-21,Stay,Maurice Williams and the Zodiacs
+1960,1960-11-28,1960-11-28,Are You Lonesome Tonight?,Elvis Presley
 1966,,,,
 1966,1966-01-01,1966-01-01,The Sound of Silence,Simon & Garfunkel
 1966,1966-01-08,1966-01-08,We Can Work It Out,The Beatles
@@ -84,6 +52,84 @@ year,issue_date,week,song,artist
 1966,1966-12-10,1966-12-10,Good Vibrations,The Beach Boys
 1966,1966-12-17,1966-12-17,Winchester Cathedral,The New Vaudeville Band
 1966,1966-12-31,1966-12-31,I'm a Believer,The Monkees
+1967,,,,
+1967,1967-01-07,1967-01-07,I'm a Believer,The Monkees
+1967,1967-02-18,1967-02-18,Kind of a Drag,The Buckinghams
+1967,1967-03-04,1967-03-04,Ruby Tuesday,The Rolling Stones
+1967,1967-03-11,1967-03-11,Love Is Here and Now You're Gone,The Supremes
+1967,1967-03-18,1967-03-18,Penny Lane,The Beatles
+1967,1967-03-25,1967-03-25,Happy Together,The Turtles
+1967,1967-04-15,1967-04-15,Somethin' Stupid,Nancy Sinatra and Frank Sinatra
+1967,1967-05-13,1967-05-13,The Happening,The Supremes
+1967,1967-05-20,1967-05-20,Groovin,The Young Rascals
+1967,1967-06-03,1967-06-03,Respect,Aretha Franklin
+1967,1967-06-17,1967-06-17,Groovin,The Young Rascals
+1967,1967-07-01,1967-07-01,Windy,The Association
+1967,1967-07-29,1967-07-29,Light My Fire,The Doors
+1967,1967-08-19,1967-08-19,All You Need Is Love,The Beatles
+1967,1967-08-26,1967-08-26,Ode to Billie Joe,Bobbie Gentry
+1967,1967-09-23,1967-09-23,The Letter,The Box Tops
+1967,1967-10-21,1967-10-21,To Sir With Love,Lulu
+1967,1967-11-25,1967-11-25,Incense and Peppermints,Strawberry Alarm Clock
+1967,1967-12-02,1967-12-02,Daydream Believer,The Monkees
+1967,1967-12-30,1967-12-30,"Hello, Goodbye",The Beatles
+1968,,,,
+1968,1968-01-06,1968-01-06,"Hello, Goodbye",The Beatles
+1968,1968-01-20,1968-01-20,Judy in Disguise (With Glasses),John Fred and his Playboy Band
+1968,1968-02-03,1968-02-03,Green Tambourine,The Lemon Pipers
+1968,1968-02-10,1968-02-10,Love Is Blue,Paul Mauriat
+1968,1968-03-16,1968-03-16,(Sittin' On) The Dock of the Bay,Otis Redding
+1968,1968-04-13,1968-04-13,Honey,Bobby Goldsboro
+1968,1968-05-18,1968-05-18,Tighten Up,Archie Bell & the Drells
+1968,1968-06-01,1968-06-01,Mrs. Robinson,Simon & Garfunkel
+1968,1968-06-22,1968-06-22,This Guy's in Love with You,Herb Alpert
+1968,1968-07-20,1968-07-20,Grazing in the Grass,Hugh Masekela
+1968,1968-08-03,1968-08-03,"Hello, I Love You",The Doors
+1968,1968-08-17,1968-08-17,People Got to Be Free,The Rascals
+1968,1968-09-21,1968-09-21,Harper Valley PTA,Jeannie C. Riley
+1968,1968-09-28,1968-09-28,Hey Jude,The Beatles
+1968,1968-11-30,1968-11-30,Love Child,Diana Ross & the Supremes
+1968,1968-12-14,1968-12-14,I Heard It Through the Grapevine,Marvin Gaye
+1969,,,,
+1969,1969-01-04,1969-01-04,I Heard It Through the Grapevine,Marvin Gaye
+1969,1969-02-01,1969-02-01,Crimson and Clover,Tommy James and the Shondells
+1969,1969-02-15,1969-02-15,Everyday People,Sly & the Family Stone
+1969,1969-03-15,1969-03-15,Dizzy,Tommy Roe
+1969,1969-04-12,1969-04-12,Medley: Aquarius/Let the Sunshine In (The Flesh Failures),The 5th Dimension
+1969,1969-05-24,1969-05-24,Get Back,The Beatles with Billy Preston
+1969,1969-06-28,1969-06-28,Love Theme from Romeo and Juliet,Henry Mancini
+1969,1969-07-12,1969-07-12,In the Year 2525 (Exordium and Terminus),Zager and Evans
+1969,1969-08-23,1969-08-23,Honky Tonk Women,The Rolling Stones
+1969,1969-09-20,1969-09-20,"Sugar, Sugar",The Archies
+1969,1969-10-18,1969-10-18,I Can't Get Next to You,The Temptations
+1969,1969-11-01,1969-11-01,Suspicious Minds,Elvis Presley
+1969,1969-11-08,1969-11-08,Wedding Bell Blues,The 5th Dimension
+1969,1969-11-29,1969-11-29,"Come Together "" / "" Something "" [ b ]",The Beatles
+1969,1969-12-06,1969-12-06,Na Na Hey Hey Kiss Him Goodbye,Steam
+1969,1969-12-20,1969-12-20,Leaving on a Jet Plane,"Peter, Paul and Mary"
+1969,1969-12-27,1969-12-27,Someday We'll Be Together,Diana Ross & the Supremes
+1970,,,,
+1970,1970-01-03,1970-01-03,Raindrops Keep Fallin' on My Head,B. J. Thomas
+1970,1970-01-31,1970-01-31,I Want You Back,The Jackson 5
+1970,1970-02-07,1970-02-07,Venus,Shocking Blue
+1970,1970-02-14,1970-02-14,"Thank You (Falettinme Be Mice Elf Agin) "" / "" Everybody Is a Star "" [ b ]",Sly & the Family Stone
+1970,1970-02-28,1970-02-28,Bridge over Troubled Water,Simon & Garfunkel
+1970,1970-04-11,1970-04-11,Let It Be,The Beatles
+1970,1970-04-25,1970-04-25,ABC,The Jackson 5
+1970,1970-05-09,1970-05-09,"American Woman "" / "" No Sugar Tonight "" [ b ]",The Guess Who
+1970,1970-05-30,1970-05-30,Everything Is Beautiful,Ray Stevens
+1970,1970-06-13,1970-06-13,"The Long and Winding Road "" / "" For You Blue "" [ b ]",The Beatles
+1970,1970-06-27,1970-06-27,The Love You Save,The Jackson 5
+1970,1970-07-11,1970-07-11,Mama Told Me (Not to Come),Three Dog Night
+1970,1970-07-25,1970-07-25,(They Long to Be) Close to You,The Carpenters
+1970,1970-08-22,1970-08-22,Make It with You,Bread
+1970,1970-08-29,1970-08-29,War,Edwin Starr
+1970,1970-09-19,1970-09-19,Ain't No Mountain High Enough,Diana Ross
+1970,1970-10-10,1970-10-10,Cracklin' Rosie,Neil Diamond
+1970,1970-10-17,1970-10-17,I'll Be There,The Jackson 5
+1970,1970-11-21,1970-11-21,I Think I Love You,The Partridge Family
+1970,1970-12-12,1970-12-12,The Tears of a Clown,Smokey Robinson & the Miracles
+1970,1970-12-26,1970-12-26,"My Sweet Lord "" / "" Isn't It a Pity "" [ b ]",George Harrison
 1971,,,,
 1971,1971-01-02,1971-01-02,"My Sweet Lord "" / "" Isn't It a Pity "" [ b ]",George Harrison
 1971,1971-01-23,1971-01-23,Knock Three Times,Dawn
@@ -104,6 +150,30 @@ year,issue_date,week,song,artist
 1971,1971-11-20,1971-11-20,Theme from Shaft,Isaac Hayes
 1971,1971-12-04,1971-12-04,Family Affair,Sly and the Family Stone
 1971,1971-12-25,1971-12-25,Brand New Key,Melanie
+1972,,,,
+1972,1972-01-01,1972-01-01,Brand New Key,Melanie
+1972,1972-01-15,1972-01-15,American Pie,Don McLean
+1972,1972-02-12,1972-02-12,Let's Stay Together,Al Green
+1972,1972-02-19,1972-02-19,Without You,Nilsson
+1972,1972-03-18,1972-03-18,Heart of Gold,Neil Young
+1972,1972-03-25,1972-03-25,A Horse with No Name,America
+1972,1972-04-15,1972-04-15,The First Time Ever I Saw Your Face,Roberta Flack
+1972,1972-05-27,1972-05-27,Oh Girl,The Chi-Lites
+1972,1972-06-03,1972-06-03,I'll Take You There,The Staple Singers
+1972,1972-06-10,1972-06-10,The Candy Man,Sammy Davis Jr.
+1972,1972-07-01,1972-07-01,Song Sung Blue,Neil Diamond
+1972,1972-07-08,1972-07-08,Lean on Me,Bill Withers
+1972,1972-07-29,1972-07-29,Alone Again (Naturally),Gilbert O'Sullivan
+1972,1972-08-26,1972-08-26,Brandy (You're a Fine Girl),Looking Glass
+1972,1972-09-02,1972-09-02,Alone Again (Naturally),Gilbert O'Sullivan
+1972,1972-09-16,1972-09-16,Black and White,Three Dog Night
+1972,1972-09-23,1972-09-23,"Baby, Don't Get Hooked on Me",Mac Davis
+1972,1972-10-14,1972-10-14,Ben,Michael Jackson
+1972,1972-10-21,1972-10-21,My Ding-a-Ling,Chuck Berry
+1972,1972-11-04,1972-11-04,I Can See Clearly Now,Johnny Nash
+1972,1972-12-02,1972-12-02,Papa Was a Rollin' Stone,The Temptations
+1972,1972-12-09,1972-12-09,I Am Woman,Helen Reddy
+1972,1972-12-16,1972-12-16,Me and Mrs. Jones,Billy Paul
 1973,,,,
 1973,1973-01-06,1973-01-06,You're So Vain,Carly Simon
 1973,1973-01-27,1973-01-27,Superstition,Stevie Wonder
@@ -210,6 +280,89 @@ year,issue_date,week,song,artist
 1975,1975-11-29,1975-11-29,"Fly, Robin, Fly",Silver Convention
 1975,1975-12-20,1975-12-20,That's the Way (I Like It),KC and the Sunshine Band
 1975,1975-12-27,1975-12-27,Let's Do It Again,The Staple Singers
+1976,,,,
+1976,1976-01-03,1976-01-03,Saturday Night,Bay City Rollers
+1976,1976-01-10,1976-01-10,Convoy,C. W. McCall
+1976,1976-01-17,1976-01-17,I Write the Songs,Barry Manilow
+1976,1976-01-24,1976-01-24,Theme from Mahogany (Do You Know Where You're Going To),Diana Ross
+1976,1976-01-31,1976-01-31,Love Rollercoaster,Ohio Players
+1976,1976-02-07,1976-02-07,50 Ways to Leave Your Lover,Paul Simon
+1976,1976-02-28,1976-02-28,Theme from S.W.A.T.,Rhythm Heritage
+1976,1976-03-06,1976-03-06,Love Machine (Part 1),The Miracles
+1976,1976-03-13,1976-03-13,"December, 1963 (Oh, What a Night)",The Four Seasons
+1976,1976-04-03,1976-04-03,Disco Lady,Johnnie Taylor
+1976,1976-05-01,1976-05-01,Let Your Love Flow,The Bellamy Brothers
+1976,1976-05-08,1976-05-08,Welcome Back,John Sebastian
+1976,1976-05-15,1976-05-15,Boogie Fever,The Sylvers
+1976,1976-05-22,1976-05-22,Silly Love Songs,Wings
+1976,1976-05-29,1976-05-29,Love Hangover,Diana Ross
+1976,1976-06-12,1976-06-12,Silly Love Songs,Wings
+1976,1976-07-10,1976-07-10,Afternoon Delight,Starland Vocal Band
+1976,1976-07-24,1976-07-24,Kiss and Say Goodbye,The Manhattans
+1976,1976-08-07,1976-08-07,Don't Go Breaking My Heart,Elton John and Kiki Dee
+1976,1976-09-04,1976-09-04,You Should Be Dancing,Bee Gees
+1976,1976-09-11,1976-09-11,"(Shake, Shake, Shake) Shake Your Booty",KC and the Sunshine Band
+1976,1976-09-18,1976-09-18,Play That Funky Music,Wild Cherry
+1976,1976-10-09,1976-10-09,A Fifth of Beethoven,Walter Murphy and the Big Apple Band
+1976,1976-10-16,1976-10-16,Disco Duck,Rick Dees and His Cast of Idiots
+1976,1976-10-23,1976-10-23,If You Leave Me Now,Chicago
+1976,1976-11-06,1976-11-06,Rock'n Me,Steve Miller Band
+1976,1976-11-13,1976-11-13,Tonight's the Night (Gonna Be Alright),Rod Stewart
+1977,,,,
+1977,1977-01-01,1977-01-01,Tonight's the Night (Gonna Be Alright),Rod Stewart
+1977,1977-01-08,1977-01-08,You Don't Have to Be a Star (To Be in My Show),Marilyn McCoo and Billy Davis Jr.
+1977,1977-01-15,1977-01-15,You Make Me Feel Like Dancing,Leo Sayer
+1977,1977-01-22,1977-01-22,I Wish,Stevie Wonder
+1977,1977-01-29,1977-01-29,Car Wash,Rose Royce
+1977,1977-02-05,1977-02-05,Torn Between Two Lovers,Mary MacGregor
+1977,1977-02-19,1977-02-19,Blinded by the Light,Manfred Mann's Earth Band
+1977,1977-02-26,1977-02-26,New Kid in Town,Eagles
+1977,1977-03-05,1977-03-05,Evergreen (Love Theme from A Star Is Born ),Barbra Streisand
+1977,1977-03-26,1977-03-26,Rich Girl,Daryl Hall & John Oates
+1977,1977-04-09,1977-04-09,Dancing Queen,ABBA
+1977,1977-04-16,1977-04-16,Don't Give Up on Us,David Soul
+1977,1977-04-23,1977-04-23,Don't Leave Me This Way,Thelma Houston
+1977,1977-04-30,1977-04-30,Southern Nights,Glen Campbell
+1977,1977-05-07,1977-05-07,Hotel California,Eagles
+1977,1977-05-14,1977-05-14,When I Need You,Leo Sayer
+1977,1977-05-21,1977-05-21,Sir Duke,Stevie Wonder
+1977,1977-06-11,1977-06-11,I'm Your Boogie Man,KC and the Sunshine Band
+1977,1977-06-18,1977-06-18,Dreams,Fleetwood Mac
+1977,1977-06-25,1977-06-25,Got to Give It Up,Marvin Gaye
+1977,1977-07-02,1977-07-02,Gonna Fly Now (Theme From Rocky ),Bill Conti
+1977,1977-07-09,1977-07-09,Undercover Angel,Alan O'Day
+1977,1977-07-16,1977-07-16,Da Doo Ron Ron,Shaun Cassidy
+1977,1977-07-23,1977-07-23,Looks Like We Made It,Barry Manilow
+1977,1977-07-30,1977-07-30,I Just Want to Be Your Everything,Andy Gibb
+1977,1977-08-20,1977-08-20,Best of My Love,The Emotions
+1977,1977-09-17,1977-09-17,I Just Want to Be Your Everything,Andy Gibb
+1977,1977-09-24,1977-09-24,Best of My Love,The Emotions
+1977,1977-10-01,1977-10-01,Star Wars Theme/Cantina Band,Meco
+1977,1977-10-15,1977-10-15,You Light Up My Life,Debby Boone
+1977,1977-12-24,1977-12-24,How Deep Is Your Love,Bee Gees
+1978,,,,
+1978,1978-01-07,1978-01-07,How Deep Is Your Love,Bee Gees
+1978,1978-01-14,1978-01-14,Baby Come Back,Player
+1978,1978-02-04,1978-02-04,Stayin' Alive,Bee Gees
+1978,1978-03-04,1978-03-04,(Love Is) Thicker Than Water,Andy Gibb
+1978,1978-03-18,1978-03-18,Night Fever,Bee Gees
+1978,1978-05-13,1978-05-13,If I Can't Have You,Yvonne Elliman
+1978,1978-05-20,1978-05-20,With a Little Luck,Wings
+1978,1978-06-03,1978-06-03,"Too Much, Too Little, Too Late",Johnny Mathis and Deniece Williams
+1978,1978-06-10,1978-06-10,You're the One That I Want,John Travolta and Olivia Newton-John
+1978,1978-06-17,1978-06-17,Shadow Dancing,Andy Gibb
+1978,1978-08-05,1978-08-05,Miss You,The Rolling Stones
+1978,1978-08-12,1978-08-12,Three Times a Lady,Commodores
+1978,1978-08-26,1978-08-26,Grease,Frankie Valli
+1978,1978-09-09,1978-09-09,Boogie Oogie Oogie,A Taste of Honey
+1978,1978-09-30,1978-09-30,Kiss You All Over,Exile
+1978,1978-10-28,1978-10-28,Hot Child in the City,Nick Gilder
+1978,1978-11-04,1978-11-04,You Needed Me,Anne Murray
+1978,1978-11-11,1978-11-11,MacArthur Park,Donna Summer
+1978,1978-12-02,1978-12-02,You Don't Bring Me Flowers,Barbra and Neil [ b ]
+1978,1978-12-09,1978-12-09,Le Freak,Chic
+1978,1978-12-16,1978-12-16,You Don't Bring Me Flowers,Barbra and Neil [ b ]
+1978,1978-12-23,1978-12-23,Le Freak,Chic
 1979,,,,
 1979,1979-01-06,1979-01-06,Too Much Heaven,Bee Gees
 1979,1979-01-20,1979-01-20,Le Freak,Chic
@@ -255,6 +408,26 @@ year,issue_date,week,song,artist
 1980,1980-10-25,1980-10-25,Woman in Love,Barbra Streisand
 1980,1980-11-15,1980-11-15,Lady,Kenny Rogers
 1980,1980-12-27,1980-12-27,(Just Like) Starting Over,John Lennon
+1981,,,,
+1981,1981-01-03,1981-01-03,(Just Like) Starting Over,John Lennon
+1981,1981-01-31,1981-01-31,The Tide Is High,Blondie
+1981,1981-02-07,1981-02-07,Celebration,Kool & the Gang
+1981,1981-02-21,1981-02-21,9 to 5,Dolly Parton
+1981,1981-02-28,1981-02-28,I Love a Rainy Night,Eddie Rabbitt
+1981,1981-03-14,1981-03-14,9 to 5,Dolly Parton
+1981,1981-03-21,1981-03-21,Keep On Loving You,REO Speedwagon
+1981,1981-03-28,1981-03-28,Rapture,Blondie
+1981,1981-04-11,1981-04-11,Kiss on My List,Daryl Hall & John Oates
+1981,1981-05-02,1981-05-02,Morning Train (Nine to Five),Sheena Easton
+1981,1981-05-16,1981-05-16,Bette Davis Eyes,Kim Carnes
+1981,1981-06-20,1981-06-20,"Medley "" [ a ]",Stars on 45
+1981,1981-06-27,1981-06-27,Bette Davis Eyes,Kim Carnes
+1981,1981-07-25,1981-07-25,The One That You Love,Air Supply
+1981,1981-08-01,1981-08-01,Jessie's Girl,Rick Springfield
+1981,1981-08-15,1981-08-15,Endless Love,Diana Ross and Lionel Richie
+1981,1981-10-17,1981-10-17,Arthur's Theme (Best That You Can Do),Christopher Cross
+1981,1981-11-07,1981-11-07,Private Eyes,Daryl Hall & John Oates
+1981,1981-11-21,1981-11-21,Physical,Olivia Newton-John
 1983,,,,
 1983,1983-01-01,1983-01-01,Maneater,Daryl Hall & John Oates
 1983,1983-01-15,1983-01-15,Down Under,Men at Work
@@ -274,6 +447,87 @@ year,issue_date,week,song,artist
 1983,1983-10-29,1983-10-29,Islands in the Stream,Kenny Rogers and Dolly Parton
 1983,1983-11-12,1983-11-12,All Night Long (All Night),Lionel Richie
 1983,1983-12-10,1983-12-10,Say Say Say,Paul McCartney and Michael Jackson
+1984,,,,
+1984,1984-01-07,1984-01-07,Say Say Say,Paul McCartney and Michael Jackson
+1984,1984-01-21,1984-01-21,Owner of a Lonely Heart,Yes
+1984,1984-02-04,1984-02-04,Karma Chameleon,Culture Club
+1984,1984-02-25,1984-02-25,Jump,Van Halen
+1984,1984-03-31,1984-03-31,Footloose,Kenny Loggins
+1984,1984-04-21,1984-04-21,Against All Odds (Take a Look at Me Now),Phil Collins
+1984,1984-05-12,1984-05-12,Hello,Lionel Richie
+1984,1984-05-26,1984-05-26,Let's Hear It for the Boy,Deniece Williams
+1984,1984-06-09,1984-06-09,Time After Time,Cyndi Lauper
+1984,1984-06-23,1984-06-23,The Reflex,Duran Duran
+1984,1984-07-07,1984-07-07,When Doves Cry,Prince
+1984,1984-08-11,1984-08-11,Ghostbusters,Ray Parker Jr.
+1984,1984-09-01,1984-09-01,What's Love Got to Do with It,Tina Turner
+1984,1984-09-22,1984-09-22,Missing You,John Waite
+1984,1984-09-29,1984-09-29,Let's Go Crazy,Prince and the Revolution
+1984,1984-10-13,1984-10-13,I Just Called to Say I Love You,Stevie Wonder
+1984,1984-11-03,1984-11-03,Caribbean Queen (No More Love on the Run),Billy Ocean
+1984,1984-11-17,1984-11-17,Wake Me Up Before You Go-Go,Wham!
+1984,1984-12-08,1984-12-08,Out of Touch,Daryl Hall and John Oates
+1984,1984-12-22,1984-12-22,Like a Virgin,Madonna
+1985,,,,
+1985,1985-01-05,1985-01-05,Like a Virgin,Madonna
+1985,1985-02-02,1985-02-02,I Want to Know What Love Is,Foreigner
+1985,1985-02-16,1985-02-16,Careless Whisper,Wham! featuring George Michael
+1985,1985-03-09,1985-03-09,Can't Fight This Feeling,REO Speedwagon
+1985,1985-03-30,1985-03-30,One More Night,Phil Collins
+1985,1985-04-13,1985-04-13,We Are the World,USA for Africa
+1985,1985-05-11,1985-05-11,Crazy for You,Madonna
+1985,1985-05-18,1985-05-18,Don't You (Forget About Me),Simple Minds
+1985,1985-05-25,1985-05-25,Everything She Wants,Wham!
+1985,1985-06-08,1985-06-08,Everybody Wants to Rule the World,Tears for Fears
+1985,1985-06-22,1985-06-22,Heaven,Bryan Adams
+1985,1985-07-06,1985-07-06,Sussudio,Phil Collins
+1985,1985-07-13,1985-07-13,A View to a Kill,Duran Duran
+1985,1985-07-27,1985-07-27,Everytime You Go Away,Paul Young
+1985,1985-08-03,1985-08-03,Shout,Tears for Fears
+1985,1985-08-24,1985-08-24,The Power of Love,Huey Lewis and the News
+1985,1985-09-07,1985-09-07,St. Elmo's Fire (Man in Motion),John Parr
+1985,1985-09-21,1985-09-21,Money for Nothing,Dire Straits
+1985,1985-10-12,1985-10-12,Oh Sheila,Ready for the World
+1985,1985-10-19,1985-10-19,Take On Me,a-ha
+1985,1985-10-26,1985-10-26,Saving All My Love for You,Whitney Houston
+1985,1985-11-02,1985-11-02,Part-Time Lover,Stevie Wonder
+1985,1985-11-09,1985-11-09,Miami Vice Theme,Jan Hammer
+1985,1985-11-16,1985-11-16,We Built This City,Starship
+1985,1985-11-30,1985-11-30,Separate Lives,Phil Collins and Marilyn Martin
+1985,1985-12-07,1985-12-07,Broken Wings,Mr. Mister
+1985,1985-12-21,1985-12-21,"Say You, Say Me",Lionel Richie
+1986,,,,
+1986,1986-01-04,1986-01-04,"Say You, Say Me",Lionel Richie
+1986,1986-01-18,1986-01-18,That's What Friends Are For,Dionne and Friends [ c ]
+1986,1986-02-15,1986-02-15,How Will I Know,Whitney Houston
+1986,1986-03-01,1986-03-01,Kyrie,Mr. Mister
+1986,1986-03-15,1986-03-15,Sara,Starship
+1986,1986-03-22,1986-03-22,These Dreams,Heart
+1986,1986-03-29,1986-03-29,Rock Me Amadeus,Falco
+1986,1986-04-19,1986-04-19,Kiss,Prince and the Revolution
+1986,1986-05-03,1986-05-03,Addicted to Love,Robert Palmer
+1986,1986-05-10,1986-05-10,West End Girls,Pet Shop Boys
+1986,1986-05-17,1986-05-17,Greatest Love of All,Whitney Houston
+1986,1986-06-07,1986-06-07,Live to Tell,Madonna
+1986,1986-06-14,1986-06-14,On My Own,Patti LaBelle and Michael McDonald
+1986,1986-07-05,1986-07-05,There'll Be Sad Songs (To Make You Cry),Billy Ocean
+1986,1986-07-12,1986-07-12,Holding Back the Years,Simply Red
+1986,1986-07-19,1986-07-19,Invisible Touch,Genesis
+1986,1986-07-26,1986-07-26,Sledgehammer,Peter Gabriel
+1986,1986-08-02,1986-08-02,Glory of Love,Peter Cetera
+1986,1986-08-16,1986-08-16,Papa Don't Preach,Madonna
+1986,1986-08-30,1986-08-30,Higher Love,Steve Winwood
+1986,1986-09-06,1986-09-06,Venus,Bananarama
+1986,1986-09-13,1986-09-13,Take My Breath Away,Berlin
+1986,1986-09-20,1986-09-20,Stuck with You,Huey Lewis and the News
+1986,1986-10-11,1986-10-11,When I Think of You,Janet Jackson
+1986,1986-10-25,1986-10-25,True Colors,Cyndi Lauper
+1986,1986-11-08,1986-11-08,Amanda,Boston
+1986,1986-11-22,1986-11-22,Human,The Human League
+1986,1986-11-29,1986-11-29,You Give Love a Bad Name,Bon Jovi
+1986,1986-12-06,1986-12-06,The Next Time I Fall,Peter Cetera and Amy Grant
+1986,1986-12-13,1986-12-13,The Way It Is,Bruce Hornsby & the Range
+1986,1986-12-20,1986-12-20,Walk Like an Egyptian,The Bangles
 1987,,,,
 1987,1987-01-03,1987-01-03,"Walk Like an Egyptian "" †",The Bangles
 1987,1987-01-17,1987-01-17,Shake You Down,Gregory Abbott
@@ -339,6 +593,40 @@ year,issue_date,week,song,artist
 1988,1988-12-03,1988-12-03,"Baby, I Love Your Way/Freebird Medley",Will to Power
 1988,1988-12-10,1988-12-10,Look Away,Chicago
 1988,1988-12-24,1988-12-24,Every Rose Has Its Thorn,Poison
+1989,,,,
+1989,1989-01-07,1989-01-07,Every Rose Has Its Thorn,Poison
+1989,1989-01-14,1989-01-14,My Prerogative,Bobby Brown
+1989,1989-01-21,1989-01-21,Two Hearts,Phil Collins
+1989,1989-02-04,1989-02-04,When I'm with You,Sheriff
+1989,1989-02-11,1989-02-11,Straight Up,Paula Abdul
+1989,1989-03-04,1989-03-04,Lost in Your Eyes,Debbie Gibson
+1989,1989-03-25,1989-03-25,The Living Years,Mike + the Mechanics
+1989,1989-04-01,1989-04-01,Eternal Flame,The Bangles
+1989,1989-04-08,1989-04-08,The Look,Roxette
+1989,1989-04-15,1989-04-15,She Drives Me Crazy,Fine Young Cannibals
+1989,1989-04-22,1989-04-22,Like a Prayer,Madonna
+1989,1989-05-13,1989-05-13,I'll Be There for You,Bon Jovi
+1989,1989-05-20,1989-05-20,Forever Your Girl,Paula Abdul
+1989,1989-06-03,1989-06-03,Rock On,Michael Damian
+1989,1989-06-10,1989-06-10,Wind Beneath My Wings,Bette Midler
+1989,1989-06-17,1989-06-17,I'll Be Loving You (Forever),New Kids on the Block
+1989,1989-06-24,1989-06-24,Satisfied,Richard Marx
+1989,1989-07-01,1989-07-01,Baby Don't Forget My Number,Milli Vanilli
+1989,1989-07-08,1989-07-08,Good Thing,Fine Young Cannibals
+1989,1989-07-15,1989-07-15,If You Don't Know Me by Now,Simply Red
+1989,1989-07-22,1989-07-22,Toy Soldiers,Martika
+1989,1989-08-05,1989-08-05,Batdance,Prince
+1989,1989-08-12,1989-08-12,Right Here Waiting,Richard Marx
+1989,1989-09-02,1989-09-02,Cold Hearted,Paula Abdul
+1989,1989-09-09,1989-09-09,Hangin' Tough,New Kids on the Block
+1989,1989-09-16,1989-09-16,Don't Wanna Lose You,Gloria Estefan
+1989,1989-09-23,1989-09-23,Girl I'm Gonna Miss You,Milli Vanilli
+1989,1989-10-07,1989-10-07,Miss You Much,Janet Jackson
+1989,1989-11-04,1989-11-04,Listen to Your Heart,Roxette
+1989,1989-11-11,1989-11-11,When I See You Smile,Bad English
+1989,1989-11-25,1989-11-25,Blame It on the Rain,Milli Vanilli
+1989,1989-12-09,1989-12-09,We Didn't Start the Fire,Billy Joel
+1989,1989-12-23,1989-12-23,Another Day in Paradise,Phil Collins
 1990,,,,
 1990,1990-01-06,1990-01-06,Another Day in Paradise,Phil Collins
 1990,1990-01-20,1990-01-20,How Am I Supposed to Live Without You,Michael Bolton
@@ -366,20 +654,72 @@ year,issue_date,week,song,artist
 1990,1990-11-10,1990-11-10,Love Takes Time,Mariah Carey
 1990,1990-12-01,1990-12-01,I'm Your Baby Tonight,Whitney Houston
 1990,1990-12-08,1990-12-08,Because I Love You (The Postman Song),Stevie B
-1992,,,,
-1992,1992-01-04,1992-01-04,Black or White,Michael Jackson
-1992,1992-01-25,1992-01-25,All 4 Love,Color Me Badd
-1992,1992-02-01,1992-02-01,Don't Let the Sun Go Down on Me,George Michael and Elton John
-1992,1992-02-08,1992-02-08,I'm Too Sexy,Right Said Fred
-1992,1992-02-29,1992-02-29,To Be with You,Mr. Big
-1992,1992-03-21,1992-03-21,Save the Best for Last,Vanessa Williams
-1992,1992-04-25,1992-04-25,Jump,Kris Kross
-1992,1992-06-20,1992-06-20,I'll Be There,Mariah Carey
-1992,1992-07-04,1992-07-04,Baby Got Back,Sir Mix-a-Lot
-1992,1992-08-08,1992-08-08,This Used to Be My Playground,Madonna
-1992,1992-08-15,1992-08-15,End of the Road,Boyz II Men
-1992,1992-11-14,1992-11-14,How Do You Talk to an Angel,The Heights
-1992,1992-11-28,1992-11-28,I Will Always Love You,Whitney Houston
+1991,,,,
+1991,1991-01-05,1991-01-05,Justify My Love,Madonna
+1991,1991-01-19,1991-01-19,Love Will Never Do (Without You),Janet Jackson
+1991,1991-01-26,1991-01-26,The First Time,Surface
+1991,1991-02-09,1991-02-09,Gonna Make You Sweat (Everybody Dance Now),C+C Music Factory featuring Freedom Williams
+1991,1991-02-23,1991-02-23,All the Man That I Need,Whitney Houston
+1991,1991-03-09,1991-03-09,Someday,Mariah Carey
+1991,1991-03-23,1991-03-23,One More Try,Timmy T
+1991,1991-03-30,1991-03-30,Coming Out of the Dark,Gloria Estefan
+1991,1991-04-13,1991-04-13,I've Been Thinking About You,Londonbeat
+1991,1991-04-20,1991-04-20,You're in Love,Wilson Phillips
+1991,1991-04-27,1991-04-27,Baby Baby,Amy Grant
+1991,1991-05-11,1991-05-11,Joyride,Roxette
+1991,1991-05-18,1991-05-18,I Like the Way (The Kissing Game),Hi-Five
+1991,1991-05-25,1991-05-25,I Don't Wanna Cry,Mariah Carey
+1991,1991-06-08,1991-06-08,More Than Words,Extreme
+1991,1991-06-15,1991-06-15,Rush Rush,Paula Abdul
+1991,1991-07-20,1991-07-20,Unbelievable,EMF
+1991,1991-07-27,1991-07-27,"(Everything I Do) I Do It for You "" †",Bryan Adams
+1991,1991-09-14,1991-09-14,The Promise of a New Day,Paula Abdul
+1991,1991-09-21,1991-09-21,I Adore Mi Amor,Color Me Badd
+1991,1991-10-05,1991-10-05,Good Vibrations,Marky Mark and the Funky Bunch featuring Loleatta Holloway
+1991,1991-10-12,1991-10-12,Emotions,Mariah Carey
+1991,1991-11-02,1991-11-02,Romantic,Karyn White
+1991,1991-11-09,1991-11-09,Cream,Prince and the New Power Generation
+1991,1991-11-23,1991-11-23,When a Man Loves a Woman,Michael Bolton
+1991,1991-11-30,1991-11-30,Set Adrift on Memory Bliss,P.M. Dawn
+1991,1991-12-07,1991-12-07,Black or White,Michael Jackson
+1993,,,,
+1993,1993-01-02,1993-01-02,I Will Always Love You,Whitney Houston
+1993,1993-03-06,1993-03-06,A Whole New World,Peabo Bryson and Regina Belle
+1993,1993-03-13,1993-03-13,Informer,Snow
+1993,1993-05-01,1993-05-01,Freak Me,Silk
+1993,1993-05-15,1993-05-15,That's the Way Love Goes,Janet Jackson
+1993,1993-07-10,1993-07-10,Weak,SWV
+1993,1993-07-24,1993-07-24,Can't Help Falling in Love,UB40
+1993,1993-09-11,1993-09-11,Dreamlover,Mariah Carey
+1993,1993-11-06,1993-11-06,I'd Do Anything for Love (But I Won't Do That),Meat Loaf
+1993,1993-12-11,1993-12-11,Again,Janet Jackson
+1993,1993-12-25,1993-12-25,Hero,Mariah Carey
+1994,,,,
+1994,1994-01-01,1994-01-01,Hero,Mariah Carey
+1994,1994-01-22,1994-01-22,All for Love,Bryan Adams / Rod Stewart / Sting
+1994,1994-02-12,1994-02-12,The Power of Love,Céline Dion
+1994,1994-03-12,1994-03-12,The Sign,Ace of Base
+1994,1994-04-09,1994-04-09,Bump n' Grind,R. Kelly
+1994,1994-05-07,1994-05-07,The Sign,Ace of Base
+1994,1994-05-21,1994-05-21,I Swear,All-4-One
+1994,1994-08-06,1994-08-06,Stay (I Missed You),Lisa Loeb & Nine Stories
+1994,1994-08-27,1994-08-27,I'll Make Love to You,Boyz II Men
+1994,1994-12-03,1994-12-03,On Bended Knee,[ 49 ]
+1994,1994-12-17,1994-12-17,Here Comes the Hotstepper,Ini Kamoze
+1994,1994-12-31,1994-12-31,On Bended Knee,Boyz II Men
+1995,,,,
+1995,1995-01-07,1995-01-07,On Bended Knee,Boyz II Men
+1995,1995-01-28,1995-01-28,Creep,TLC
+1995,1995-02-25,1995-02-25,Take a Bow,Madonna
+1995,1995-04-15,1995-04-15,This Is How We Do It,Montell Jordan
+1995,1995-06-03,1995-06-03,Have You Ever Really Loved a Woman?,Bryan Adams
+1995,1995-07-08,1995-07-08,Waterfalls,TLC
+1995,1995-08-26,1995-08-26,Kiss from a Rose,Seal
+1995,1995-09-02,1995-09-02,You Are Not Alone,Michael Jackson
+1995,1995-09-09,1995-09-09,Gangsta's Paradise,Coolio featuring L.V.
+1995,1995-09-30,1995-09-30,Fantasy,Mariah Carey
+1995,1995-11-25,1995-11-25,Exhale (Shoop Shoop),Whitney Houston
+1995,1995-12-02,1995-12-02,One Sweet Day,Mariah Carey and Boyz II Men
 1998,,,,
 1998,1998-01-03,1998-01-03,"Candle in the Wind 1997 "" / "" Something About the Way You Look Tonight",Elton John
 1998,1998-01-17,1998-01-17,Truly Madly Deeply,Savage Garden
@@ -399,26 +739,41 @@ year,issue_date,week,song,artist
 1998,1998-11-14,1998-11-14,Doo Wop (That Thing),Lauryn Hill
 1998,1998-11-28,1998-11-28,Lately,Divine
 1998,1998-12-05,1998-12-05,I'm Your Angel,R. Kelly and Céline Dion
-2000,,,,
-2000,2000-01-01,2000-01-01,Smooth,Santana featuring Rob Thomas
-2000,2000-01-15,2000-01-15,What a Girl Wants,Christina Aguilera
-2000,2000-01-29,2000-01-29,I Knew I Loved You,Savage Garden
-2000,2000-02-19,2000-02-19,Thank God I Found You,Mariah Carey featuring Joe and 98 Degrees
-2000,2000-02-26,2000-02-26,I Knew I Loved You,Savage Garden
-2000,2000-03-04,2000-03-04,Amazed,Lonestar
-2000,2000-03-18,2000-03-18,Say My Name,Destiny's Child
-2000,2000-04-08,2000-04-08,Maria Maria,Santana featuring The Product G&B
-2000,2000-06-17,2000-06-17,Try Again,Aaliyah
-2000,2000-06-24,2000-06-24,Be with You,Enrique Iglesias
-2000,2000-07-15,2000-07-15,Everything You Want,Vertical Horizon
-2000,2000-07-22,2000-07-22,Bent,Matchbox Twenty
-2000,2000-07-29,2000-07-29,It's Gonna Be Me,NSYNC
-2000,2000-08-12,2000-08-12,Incomplete,Sisqó
-2000,2000-08-26,2000-08-26,Doesn't Really Matter,Janet
-2000,2000-09-16,2000-09-16,Music,Madonna
-2000,2000-10-14,2000-10-14,Come On Over Baby (All I Want Is You),Christina Aguilera
-2000,2000-11-11,2000-11-11,With Arms Wide Open,Creed
-2000,2000-11-18,2000-11-18,Independent Women,Destiny's Child
+1999,,,,
+1999,1999-01-02,1999-01-02,I'm Your Angel,R. Kelly and Céline Dion
+1999,1999-01-16,1999-01-16,Have You Ever?,Brandy
+1999,1999-01-30,1999-01-30,...Baby One More Time,Britney Spears
+1999,1999-02-13,1999-02-13,Angel of Mine,Monica
+1999,1999-03-13,1999-03-13,"Believe "" †",Cher
+1999,1999-04-10,1999-04-10,No Scrubs,TLC
+1999,1999-05-08,1999-05-08,Livin' la Vida Loca,Ricky Martin
+1999,1999-06-12,1999-06-12,If You Had My Love,Jennifer Lopez
+1999,1999-07-17,1999-07-17,"Bills, Bills, Bills",Destiny's Child
+1999,1999-07-24,1999-07-24,Wild Wild West,Will Smith featuring Dru Hill and Kool Moe Dee
+1999,1999-07-31,1999-07-31,Genie in a Bottle,Christina Aguilera
+1999,1999-09-04,1999-09-04,Bailamos,Enrique Iglesias
+1999,1999-09-18,1999-09-18,Unpretty,TLC
+1999,1999-10-09,1999-10-09,Heartbreaker,Mariah Carey featuring Jay-Z
+1999,1999-10-23,1999-10-23,Smooth,Santana featuring Rob Thomas
+2001,,,,
+2001,2001-01-06,2001-01-06,Independent Women,Destiny's Child
+2001,2001-02-03,2001-02-03,It Wasn't Me,"Shaggy featuring Ricardo ""RikRok"" Ducent"
+2001,2001-02-17,2001-02-17,Ms. Jackson,OutKast
+2001,2001-02-24,2001-02-24,Stutter,Joe featuring Mystikal
+2001,2001-03-24,2001-03-24,Butterfly,Crazy Town
+2001,2001-03-31,2001-03-31,Angel,Shaggy featuring Rayvon
+2001,2001-04-07,2001-04-07,Butterfly,Crazy Town
+2001,2001-04-14,2001-04-14,All for You,Janet
+2001,2001-06-02,2001-06-02,Lady Marmalade,"Christina Aguilera , Lil' Kim , Mýa and Pink"
+2001,2001-07-07,2001-07-07,U Remind Me,Usher
+2001,2001-08-04,2001-08-04,Bootylicious,Destiny's Child
+2001,2001-08-18,2001-08-18,Fallin,Alicia Keys
+2001,2001-09-08,2001-09-08,I'm Real (Murder Remix),Jennifer Lopez featuring Ja Rule
+2001,2001-09-29,2001-09-29,Fallin,Alicia Keys
+2001,2001-10-20,2001-10-20,I'm Real (Murder Remix),Jennifer Lopez featuring Ja Rule
+2001,2001-11-03,2001-11-03,Family Affair,Mary J. Blige
+2001,2001-12-15,2001-12-15,U Got It Bad,Usher
+2001,2001-12-22,2001-12-22,How You Remind Me,Nickelback
 2004,,,,
 2004,2004-01-03,2004-01-03,Hey Ya!,OutKast
 2004,2004-02-14,2004-02-14,The Way You Move,OutKast featuring Sleepy Brown
@@ -433,22 +788,60 @@ year,issue_date,week,song,artist
 2004,2004-09-11,2004-09-11,Goodies,Ciara featuring Petey Pablo
 2004,2004-10-30,2004-10-30,My Boo,Usher and Alicia Keys
 2004,2004-12-11,2004-12-11,Drop It Like It's Hot,Snoop Dogg featuring Pharrell
-2009,,,,
-2009,2009-01-03,2009-01-03,Single Ladies (Put a Ring on It),Beyoncé
-2009,2009-01-17,2009-01-17,Just Dance,Lady Gaga featuring Colby O'Donis
-2009,2009-02-07,2009-02-07,My Life Would Suck Without You,Kelly Clarkson
-2009,2009-02-21,2009-02-21,Crack a Bottle,"Eminem , Dr. Dre and 50 Cent"
-2009,2009-02-28,2009-02-28,Right Round,Flo Rida
-2009,2009-04-11,2009-04-11,Poker Face,Lady Gaga
-2009,2009-04-18,2009-04-18,"Boom Boom Pow "" †",The Black Eyed Peas
-2009,2009-07-11,2009-07-11,I Gotta Feeling,[ 62 ] [ 63 ]
-2009,2009-10-17,2009-10-17,Down,Jay Sean featuring Lil Wayne
-2009,2009-10-24,2009-10-24,3,Britney Spears
-2009,2009-10-31,2009-10-31,Down,Jay Sean featuring Lil Wayne
-2009,2009-11-07,2009-11-07,Fireflies,Owl City
-2009,2009-11-14,2009-11-14,Whatcha Say,Jason Derulo
-2009,2009-11-21,2009-11-21,Fireflies,Owl City
-2009,2009-11-28,2009-11-28,Empire State of Mind,Jay-Z and Alicia Keys
+2005,,,,
+2005,2005-01-01,2005-01-01,Let Me Love You,Mario
+2005,2005-03-05,2005-03-05,Candy Shop,50 Cent featuring Olivia
+2005,2005-05-07,2005-05-07,Hollaback Girl,Gwen Stefani
+2005,2005-06-04,2005-06-04,"We Belong Together "" †",Mariah Carey
+2005,2005-07-02,2005-07-02,Inside Your Heaven,Carrie Underwood
+2005,2005-07-09,2005-07-09,"We Belong Together"" †",Mariah Carey
+2005,2005-09-17,2005-09-17,Gold Digger,Kanye West featuring Jamie Foxx
+2005,2005-11-26,2005-11-26,Run It!,Chris Brown
+2005,2005-12-31,2005-12-31,Don't Forget About Us,Mariah Carey
+2007,,,,
+2007,2007-01-06,2007-01-06,"Irreplaceable "" †",Beyoncé
+2007,2007-02-24,2007-02-24,Say It Right,Nelly Furtado
+2007,2007-03-03,2007-03-03,What Goes Around...Comes Around,Justin Timberlake
+2007,2007-03-10,2007-03-10,This Is Why I'm Hot,Mims
+2007,2007-03-24,2007-03-24,Glamorous,Fergie featuring Ludacris
+2007,2007-04-07,2007-04-07,Don't Matter,Akon
+2007,2007-04-21,2007-04-21,Give It to Me,Timbaland featuring Nelly Furtado and Justin Timberlake
+2007,2007-05-05,2007-05-05,Girlfriend,Avril Lavigne
+2007,2007-05-12,2007-05-12,Makes Me Wonder,Maroon 5
+2007,2007-05-26,2007-05-26,Buy U a Drank (Shawty Snappin'),T-Pain featuring Yung Joc
+2007,2007-06-02,2007-06-02,Makes Me Wonder,Maroon 5
+2007,2007-06-09,2007-06-09,Umbrella,Rihanna featuring Jay-Z
+2007,2007-07-28,2007-07-28,Hey There Delilah,Plain White T's
+2007,2007-08-11,2007-08-11,Beautiful Girls,Sean Kingston
+2007,2007-09-08,2007-09-08,Big Girls Don't Cry,Fergie
+2007,2007-09-15,2007-09-15,Crank That (Soulja Boy),Soulja Boy Tell 'Em
+2007,2007-09-29,2007-09-29,Stronger,Kanye West
+2007,2007-10-06,2007-10-06,Crank That (Soulja Boy),Soulja Boy Tell 'Em
+2007,2007-11-10,2007-11-10,Kiss Kiss,Chris Brown featuring T-Pain
+2007,2007-12-01,2007-12-01,No One,Alicia Keys
+2008,,,,
+2008,2008-01-05,2008-01-05,"Low "" †",Flo Rida featuring T-Pain
+2008,2008-03-15,2008-03-15,Love in This Club,Usher featuring Young Jeezy
+2008,2008-04-05,2008-04-05,Bleeding Love,Leona Lewis
+2008,2008-04-12,2008-04-12,Touch My Body,Mariah Carey
+2008,2008-04-26,2008-04-26,Bleeding Love,Leona Lewis
+2008,2008-05-03,2008-05-03,Lollipop,Lil Wayne featuring Static Major
+2008,2008-05-10,2008-05-10,Bleeding Love,Leona Lewis
+2008,2008-05-24,2008-05-24,Take a Bow,Rihanna
+2008,2008-05-31,2008-05-31,Lollipop,Lil Wayne featuring Static Major
+2008,2008-06-28,2008-06-28,Viva la Vida,Coldplay
+2008,2008-07-05,2008-07-05,I Kissed a Girl,Katy Perry
+2008,2008-08-23,2008-08-23,Disturbia,Rihanna
+2008,2008-09-06,2008-09-06,Whatever You Like,T.I.
+2008,2008-09-27,2008-09-27,So What,Pink
+2008,2008-10-04,2008-10-04,Whatever You Like,T.I.
+2008,2008-10-18,2008-10-18,Live Your Life,T.I. featuring Rihanna
+2008,2008-10-25,2008-10-25,Womanizer,Britney Spears
+2008,2008-11-01,2008-11-01,Whatever You Like,T.I.
+2008,2008-11-15,2008-11-15,Live Your Life,T.I. featuring Rihanna
+2008,2008-12-13,2008-12-13,Single Ladies (Put a Ring on It),Beyoncé
+2008,2008-12-20,2008-12-20,Live Your Life,T.I. featuring Rihanna
+2008,2008-12-27,2008-12-27,Single Ladies (Put a Ring on It),Beyoncé
 2010,,,,
 2010,2010-01-02,2010-01-02,"Tik Tok "" †",Kesha
 2010,2010-03-06,2010-03-06,Imma Be,The Black Eyed Peas
@@ -469,35 +862,23 @@ year,issue_date,week,song,artist
 2010,2010-12-04,2010-12-04,Only Girl (In the World),Rihanna
 2010,2010-12-11,2010-12-11,Raise Your Glass,Pink
 2010,2010-12-18,2010-12-18,Firework,Katy Perry
-2013,,,,
-2013,2013-01-05,2013-01-05,Locked Out of Heaven,Bruno Mars
-2013,2013-02-02,2013-02-02,"Thrift Shop "" † [ 4 ]",Macklemore & Ryan Lewis featuring Wanz
-2013,2013-03-02,2013-03-02,Harlem Shake,Baauer
-2013,2013-04-06,2013-04-06,"Thrift Shop"" † [ 4 ]",Macklemore & Ryan Lewis featuring Wanz
-2013,2013-04-20,2013-04-20,When I Was Your Man,Bruno Mars
-2013,2013-04-27,2013-04-27,Just Give Me a Reason,Pink featuring Nate Ruess
-2013,2013-05-18,2013-05-18,Can't Hold Us,Macklemore & Ryan Lewis featuring Ray Dalton
-2013,2013-06-22,2013-06-22,Blurred Lines,Robin Thicke featuring T.I. and Pharrell
-2013,2013-09-14,2013-09-14,Roar,Katy Perry
-2013,2013-09-28,2013-09-28,Wrecking Ball,Miley Cyrus
-2013,2013-10-12,2013-10-12,Royals,Lorde
-2013,2013-12-14,2013-12-14,Wrecking Ball,Miley Cyrus
-2013,2013-12-21,2013-12-21,The Monster,Eminem featuring Rihanna
-2017,,,,
-2017,2017-01-07,2017-01-07,Starboy,The Weeknd featuring Daft Punk
-2017,2017-01-14,2017-01-14,Black Beatles,Rae Sremmurd featuring Gucci Mane
-2017,2017-01-21,2017-01-21,Bad and Boujee,Migos featuring Lil Uzi Vert
-2017,2017-01-28,2017-01-28,"Shape of You "" †",Ed Sheeran
-2017,2017-02-04,2017-02-04,Bad and Boujee,Migos featuring Lil Uzi Vert
-2017,2017-02-18,2017-02-18,"Shape of You"" †",Ed Sheeran
-2017,2017-05-06,2017-05-06,Humble,Kendrick Lamar
-2017,2017-05-13,2017-05-13,That's What I Like,Bruno Mars
-2017,2017-05-20,2017-05-20,I'm the One,"DJ Khaled featuring Justin Bieber , Quavo , Chance the Rapper and Lil Wayne"
-2017,2017-05-27,2017-05-27,Despacito,Luis Fonsi and Daddy Yankee featuring Justin Bieber
-2017,2017-09-16,2017-09-16,Look What You Made Me Do,Taylor Swift
-2017,2017-10-07,2017-10-07,Bodak Yellow,Cardi B
-2017,2017-10-28,2017-10-28,Rockstar,Post Malone featuring 21 Savage
-2017,2017-12-23,2017-12-23,Perfect,Ed Sheeran and Beyoncé
+2012,,,,
+2012,2012-01-07,2012-01-07,Sexy and I Know It,LMFAO
+2012,2012-01-21,2012-01-21,We Found Love,Rihanna featuring Calvin Harris
+2012,2012-02-04,2012-02-04,Set Fire to the Rain,Adele
+2012,2012-02-18,2012-02-18,Stronger (What Doesn't Kill You),Kelly Clarkson
+2012,2012-03-03,2012-03-03,Part of Me,Katy Perry
+2012,2012-03-10,2012-03-10,Stronger (What Doesn't Kill You),Kelly Clarkson
+2012,2012-03-17,2012-03-17,We Are Young,Fun featuring Janelle Monáe
+2012,2012-04-28,2012-04-28,"Somebody That I Used to Know "" †",Gotye featuring Kimbra
+2012,2012-06-23,2012-06-23,Call Me Maybe,Carly Rae Jepsen
+2012,2012-08-25,2012-08-25,Whistle,Flo Rida
+2012,2012-09-01,2012-09-01,We Are Never Ever Getting Back Together,Taylor Swift
+2012,2012-09-15,2012-09-15,Whistle,Flo Rida
+2012,2012-09-22,2012-09-22,We Are Never Ever Getting Back Together,Taylor Swift
+2012,2012-09-29,2012-09-29,One More Night,Maroon 5
+2012,2012-12-01,2012-12-01,Diamonds,Rihanna
+2012,2012-12-22,2012-12-22,Locked Out of Heaven,Bruno Mars
 2019,,,,
 2019,2019-01-05,2019-01-05,"Thank U, Next",Ariana Grande
 2019,2019-01-12,2019-01-12,Without Me,Halsey
@@ -519,3 +900,173 @@ year,issue_date,week,song,artist
 2019,2019-11-30,2019-11-30,Circles,Post Malone
 2019,2019-12-14,2019-12-14,Heartless,The Weeknd
 2019,2019-12-21,2019-12-21,All I Want for Christmas Is You,Mariah Carey
+2020,,,,
+2020,2020-01-04,2020-01-04,All I Want for Christmas Is You,Mariah Carey
+2020,2020-01-11,2020-01-11,Circles,Post Malone
+2020,2020-01-18,2020-01-18,The Box,Roddy Ricch
+2020,2020-04-04,2020-04-04,"Blinding Lights "" †",The Weeknd
+2020,2020-04-18,2020-04-18,Toosie Slide,Drake
+2020,2020-04-25,2020-04-25,"Blinding Lights"" †",The Weeknd
+2020,2020-05-09,2020-05-09,The Scotts,"The Scotts, [ a ] Travis Scott and Kid Cudi"
+2020,2020-05-16,2020-05-16,Say So,Doja Cat featuring Nicki Minaj
+2020,2020-05-23,2020-05-23,Stuck with U,Ariana Grande and Justin Bieber
+2020,2020-05-30,2020-05-30,Savage,Megan Thee Stallion featuring Beyoncé
+2020,2020-06-06,2020-06-06,Rain on Me,Lady Gaga and Ariana Grande
+2020,2020-06-13,2020-06-13,Rockstar,DaBaby featuring Roddy Ricch
+2020,2020-06-27,2020-06-27,Trollz,6ix9ine and Nicki Minaj
+2020,2020-07-04,2020-07-04,Rockstar,DaBaby featuring Roddy Ricch
+2020,2020-08-08,2020-08-08,Cardigan,Taylor Swift
+2020,2020-08-15,2020-08-15,Watermelon Sugar,Harry Styles
+2020,2020-08-22,2020-08-22,WAP,Cardi B featuring Megan Thee Stallion
+2020,2020-09-05,2020-09-05,Dynamite,BTS
+2020,2020-09-19,2020-09-19,WAP,Cardi B featuring Megan Thee Stallion
+2020,2020-10-03,2020-10-03,Dynamite,BTS
+2020,2020-10-10,2020-10-10,Franchise,Travis Scott featuring Young Thug and M.I.A.
+2020,2020-10-17,2020-10-17,Savage Love (Laxed – Siren Beat),"Jawsh 685 , Jason Derulo and BTS"
+2020,2020-10-24,2020-10-24,Mood,24kGoldn featuring Iann Dior
+2020,2020-11-07,2020-11-07,Positions,Ariana Grande
+2020,2020-11-14,2020-11-14,Mood,24kGoldn featuring Iann Dior
+2020,2020-12-05,2020-12-05,Life Goes On,BTS
+2020,2020-12-12,2020-12-12,Mood,24kGoldn featuring Iann Dior
+2020,2020-12-19,2020-12-19,All I Want for Christmas Is You,Mariah Carey
+2020,2020-12-26,2020-12-26,Willow,Taylor Swift
+2021,,,,
+2021,2021-01-02,2021-01-02,All I Want for Christmas Is You,Mariah Carey
+2021,2021-01-09,2021-01-09,Mood,24kGoldn featuring Iann Dior
+2021,2021-01-23,2021-01-23,Drivers License,Olivia Rodrigo
+2021,2021-03-20,2021-03-20,What's Next,Drake
+2021,2021-03-27,2021-03-27,Up,Cardi B
+2021,2021-04-03,2021-04-03,Peaches,Justin Bieber featuring Daniel Caesar and Giveon
+2021,2021-04-10,2021-04-10,Montero (Call Me by Your Name),Lil Nas X
+2021,2021-04-17,2021-04-17,Leave the Door Open,Silk Sonic ( Bruno Mars and Anderson .Paak ) [ note 1 ]
+2021,2021-04-24,2021-04-24,Rapstar,Polo G
+2021,2021-05-08,2021-05-08,Save Your Tears,The Weeknd and Ariana Grande
+2021,2021-05-22,2021-05-22,Leave the Door Open,Silk Sonic (Bruno Mars and Anderson .Paak)
+2021,2021-05-29,2021-05-29,Good 4 U,Olivia Rodrigo
+2021,2021-06-05,2021-06-05,Butter,BTS
+2021,2021-07-24,2021-07-24,Permission to Dance,[ 62 ] [ 63 ]
+2021,2021-07-31,2021-07-31,Butter,[ 64 ] [ 65 ]
+2021,2021-08-14,2021-08-14,Stay,The Kid Laroi and Justin Bieber
+2021,2021-09-11,2021-09-11,Butter,BTS
+2021,2021-09-18,2021-09-18,Way 2 Sexy,Drake featuring Future and Young Thug
+2021,2021-09-25,2021-09-25,Stay,The Kid Laroi and Justin Bieber
+2021,2021-10-09,2021-10-09,My Universe,Coldplay and BTS
+2021,2021-10-16,2021-10-16,Stay,The Kid Laroi and Justin Bieber
+2021,2021-10-23,2021-10-23,Industry Baby,Lil Nas X and Jack Harlow
+2021,2021-10-30,2021-10-30,Easy on Me,Adele
+2021,2021-11-27,2021-11-27,All Too Well (Taylor's Version),Taylor Swift
+2021,2021-12-04,2021-12-04,Easy on Me,Adele
+2021,2021-12-25,2021-12-25,All I Want for Christmas Is You,Mariah Carey
+2022,,,,
+2022,2022-01-01,2022-01-01,All I Want for Christmas Is You,Mariah Carey
+2022,2022-01-15,2022-01-15,Easy on Me,Adele
+2022,2022-02-05,2022-02-05,We Don't Talk About Bruno,"Carolina Gaitán , Mauro Castillo, Adassa , Rhenzy Feliz , Diane Guerrero , Stephanie Beatriz and the Encanto cast"
+2022,2022-03-12,2022-03-12,"Heat Waves "" †",Glass Animals
+2022,2022-04-16,2022-04-16,As It Was,Harry Styles
+2022,2022-04-23,2022-04-23,First Class,Jack Harlow
+2022,2022-04-30,2022-04-30,As It Was,Harry Styles
+2022,2022-05-14,2022-05-14,Wait for U,Future featuring Drake and Tems
+2022,2022-05-21,2022-05-21,First Class,Jack Harlow
+2022,2022-06-04,2022-06-04,As It Was,Harry Styles
+2022,2022-07-02,2022-07-02,Jimmy Cooks,Drake featuring 21 Savage
+2022,2022-07-09,2022-07-09,As It Was,Harry Styles
+2022,2022-07-30,2022-07-30,About Damn Time,Lizzo
+2022,2022-08-13,2022-08-13,Break My Soul,Beyoncé
+2022,2022-08-27,2022-08-27,Super Freaky Girl,Nicki Minaj
+2022,2022-09-03,2022-09-03,As It Was,Harry Styles
+2022,2022-10-08,2022-10-08,Bad Habit,Steve Lacy
+2022,2022-10-29,2022-10-29,Unholy,Sam Smith and Kim Petras
+2022,2022-11-05,2022-11-05,Anti-Hero,Taylor Swift
+2022,2022-12-17,2022-12-17,All I Want for Christmas Is You,Mariah Carey
+2023,,,,
+2023,2023-01-07,2023-01-07,All I Want for Christmas Is You,Mariah Carey
+2023,2023-01-14,2023-01-14,Anti-Hero,Taylor Swift
+2023,2023-01-28,2023-01-28,Flowers,Miley Cyrus
+2023,2023-03-11,2023-03-11,Die for You,The Weeknd and Ariana Grande
+2023,2023-03-18,2023-03-18,"Last Night "" †",Morgan Wallen
+2023,2023-03-25,2023-03-25,Flowers,Miley Cyrus
+2023,2023-04-08,2023-04-08,Like Crazy,Jimin
+2023,2023-04-15,2023-04-15,"Last Night"" †",Morgan Wallen
+2023,2023-04-29,2023-04-29,Kill Bill,SZA
+2023,2023-05-06,2023-05-06,"Last Night"" †",Morgan Wallen
+2023,2023-07-15,2023-07-15,Vampire,Olivia Rodrigo
+2023,2023-07-22,2023-07-22,"Last Night"" †",Morgan Wallen
+2023,2023-07-29,2023-07-29,Seven,Jung Kook featuring Latto
+2023,2023-08-05,2023-08-05,Try That in a Small Town,Jason Aldean
+2023,2023-08-12,2023-08-12,"Last Night"" †",Morgan Wallen
+2023,2023-08-26,2023-08-26,Rich Men North of Richmond,Oliver Anthony Music
+2023,2023-09-09,2023-09-09,I Remember Everything,Zach Bryan featuring Kacey Musgraves
+2023,2023-09-16,2023-09-16,Paint the Town Red,Doja Cat
+2023,2023-09-23,2023-09-23,Vampire,Olivia Rodrigo
+2023,2023-09-30,2023-09-30,Slime You Out,Drake featuring SZA
+2023,2023-10-07,2023-10-07,Paint the Town Red,Doja Cat
+2023,2023-10-21,2023-10-21,First Person Shooter,Drake featuring J. Cole
+2023,2023-10-28,2023-10-28,Cruel Summer,Taylor Swift
+2023,2023-11-11,2023-11-11,Is It Over Now?,[ 92 ] [ 6 ]
+2023,2023-11-18,2023-11-18,Cruel Summer,[ 93 ] [ 94 ]
+2023,2023-12-02,2023-12-02,Lovin on Me,Jack Harlow
+2023,2023-12-09,2023-12-09,Rockin' Around the Christmas Tree,Brenda Lee
+2023,2023-12-23,2023-12-23,All I Want for Christmas Is You,Mariah Carey
+2024,,,,
+2024,2024-01-06,2024-01-06,Rockin' Around the Christmas Tree,Brenda Lee
+2024,2024-01-13,2024-01-13,Lovin on Me,Jack Harlow
+2024,2024-01-27,2024-01-27,"Yes, And?",Ariana Grande
+2024,2024-02-03,2024-02-03,Lovin on Me,Jack Harlow
+2024,2024-02-10,2024-02-10,Hiss,Megan Thee Stallion
+2024,2024-02-17,2024-02-17,Lovin on Me,Jack Harlow
+2024,2024-03-02,2024-03-02,Texas Hold 'Em,Beyoncé
+2024,2024-03-16,2024-03-16,Carnival,¥$ : Ye and Ty Dolla Sign featuring Rich the Kid and Playboi Carti
+2024,2024-03-23,2024-03-23,We Can't Be Friends (Wait for Your Love),Ariana Grande
+2024,2024-03-30,2024-03-30,"Lose Control "" †",Teddy Swims
+2024,2024-04-06,2024-04-06,Like That,"Future , Metro Boomin and Kendrick Lamar"
+2024,2024-04-27,2024-04-27,Too Sweet,Hozier
+2024,2024-05-04,2024-05-04,Fortnight,Taylor Swift featuring Post Malone
+2024,2024-05-18,2024-05-18,Not Like Us,Kendrick Lamar
+2024,2024-05-25,2024-05-25,I Had Some Help,Post Malone featuring Morgan Wallen
+2024,2024-06-29,2024-06-29,Please Please Please,Sabrina Carpenter
+2024,2024-07-06,2024-07-06,I Had Some Help,Post Malone featuring Morgan Wallen
+2024,2024-07-13,2024-07-13,A Bar Song (Tipsy),Shaboozey
+2024,2024-07-20,2024-07-20,Not Like Us,Kendrick Lamar
+2024,2024-07-27,2024-07-27,A Bar Song (Tipsy),Shaboozey
+2024,2024-11-02,2024-11-02,Love Somebody,Morgan Wallen
+2024,2024-11-09,2024-11-09,A Bar Song (Tipsy),Shaboozey
+2024,2024-12-07,2024-12-07,Squabble Up,Kendrick Lamar
+2024,2024-12-14,2024-12-14,All I Want for Christmas Is You,Mariah Carey
+2025,,,,
+2025,2025-01-04,2025-01-04,All I Want for Christmas Is You,Mariah Carey
+2025,2025-01-11,2025-01-11,"Die with a Smile "" †",Lady Gaga and Bruno Mars
+2025,2025-02-08,2025-02-08,4x4,Travis Scott
+2025,2025-02-15,2025-02-15,"Die with a Smile"" †",Lady Gaga and Bruno Mars
+2025,2025-02-22,2025-02-22,Not Like Us,Kendrick Lamar
+2025,2025-03-01,2025-03-01,Luther,Kendrick Lamar and SZA
+2025,2025-05-31,2025-05-31,What I Want,Morgan Wallen featuring Tate McRae
+2025,2025-06-07,2025-06-07,Ordinary,Alex Warren
+2025,2025-06-21,2025-06-21,Manchild,Sabrina Carpenter
+2025,2025-06-28,2025-06-28,Ordinary,Alex Warren
+2025,2025-08-16,2025-08-16,Golden,"Huntrix : Ejae , Audrey Nuna and Rei Ami"
+2025,2025-08-23,2025-08-23,Ordinary,Alex Warren
+2025,2025-08-30,2025-08-30,Golden,"Huntrix: Ejae, Audrey Nuna and Rei Ami"
+2025,2025-10-18,2025-10-18,The Fate of Ophelia,Taylor Swift
+2025,2025-12-13,2025-12-13,All I Want for Christmas Is You,Mariah Carey
+2026,,,,
+2026,2026-01-03,2026-01-03,All I Want for Christmas Is You,Mariah Carey
+2026,2026-01-10,2026-01-10,The Fate of Ophelia,Taylor Swift
+2026,2026-01-24,2026-01-24,I Just Might,Bruno Mars
+2026,2026-02-07,2026-02-07,Aperture,Harry Styles
+2026,2026-02-14,2026-02-14,"Choosin' Texas "" †",Ella Langley
+2026,2026-02-21,2026-02-21,DTMF,Bad Bunny
+2026,2026-02-28,2026-02-28,Opalite,Taylor Swift
+2026,2026-03-07,2026-03-07,"Choosin' Texas"" †",Ella Langley
+2026,2026-03-14,2026-03-14,I Just Might,Bruno Mars
+2026,2026-03-21,2026-03-21,"Choosin' Texas"" †",Ella Langley
+2026,2026-04-04,2026-04-04,Swim,BTS
+2026,2026-04-11,2026-04-11,"Choosin' Texas"" †",Ella Langley
+2026,2026-05-02,2026-05-02,Drop Dead,Olivia Rodrigo
+2026,2026-05-09,2026-05-09,"Choosin' Texas"" †",Ella Langley
+2026,2026-05-30,2026-05-30,Janice STFU,Drake
+2026,2026-06-13,2026-06-13,Hate That I Made You Love Me,Ariana Grande
+2026,2026-06-20,2026-06-20,"I Knew It, I Knew You",Taylor Swift
+2026,2026-07-04,2026-07-04,"Choosin' Texas"" †",Ella Langley
+2026,2026-10-10,2026-10-10,Patient Zero,Taylor Swift
+2026,2026-10-31,2026-10-31,"Choosin' Texas"" †",Ella Langley
+2026,2026-12-12,2026-12-12,All I Want for Christmas Is You,Mariah Carey

@@ -1,1 +1,135 @@
-[]
+[
+  {
+    "year": 2001,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-01-06",
+    "week": "2001-01-06",
+    "song": "Independent Women",
+    "artist": "Destiny's Child"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-02-03",
+    "week": "2001-02-03",
+    "song": "It Wasn't Me",
+    "artist": "Shaggy featuring Ricardo \"RikRok\" Ducent"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-02-17",
+    "week": "2001-02-17",
+    "song": "Ms. Jackson",
+    "artist": "OutKast"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-02-24",
+    "week": "2001-02-24",
+    "song": "Stutter",
+    "artist": "Joe featuring Mystikal"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-03-24",
+    "week": "2001-03-24",
+    "song": "Butterfly",
+    "artist": "Crazy Town"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-03-31",
+    "week": "2001-03-31",
+    "song": "Angel",
+    "artist": "Shaggy featuring Rayvon"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-04-07",
+    "week": "2001-04-07",
+    "song": "Butterfly",
+    "artist": "Crazy Town"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-04-14",
+    "week": "2001-04-14",
+    "song": "All for You",
+    "artist": "Janet"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-06-02",
+    "week": "2001-06-02",
+    "song": "Lady Marmalade",
+    "artist": "Christina Aguilera , Lil' Kim , Mýa and Pink"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-07-07",
+    "week": "2001-07-07",
+    "song": "U Remind Me",
+    "artist": "Usher"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-08-04",
+    "week": "2001-08-04",
+    "song": "Bootylicious",
+    "artist": "Destiny's Child"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-08-18",
+    "week": "2001-08-18",
+    "song": "Fallin",
+    "artist": "Alicia Keys"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-09-08",
+    "week": "2001-09-08",
+    "song": "I'm Real (Murder Remix)",
+    "artist": "Jennifer Lopez featuring Ja Rule"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-09-29",
+    "week": "2001-09-29",
+    "song": "Fallin",
+    "artist": "Alicia Keys"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-10-20",
+    "week": "2001-10-20",
+    "song": "I'm Real (Murder Remix)",
+    "artist": "Jennifer Lopez featuring Ja Rule"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-11-03",
+    "week": "2001-11-03",
+    "song": "Family Affair",
+    "artist": "Mary J. Blige"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-12-15",
+    "week": "2001-12-15",
+    "song": "U Got It Bad",
+    "artist": "Usher"
+  },
+  {
+    "year": 2001,
+    "issue_date": "2001-12-22",
+    "week": "2001-12-22",
+    "song": "How You Remind Me",
+    "artist": "Nickelback"
+  }
+]

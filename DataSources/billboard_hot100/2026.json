@@ -1,1 +1,156 @@
-[]
+[
+  {
+    "year": 2026,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-01-03",
+    "week": "2026-01-03",
+    "song": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-01-10",
+    "week": "2026-01-10",
+    "song": "The Fate of Ophelia",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-01-24",
+    "week": "2026-01-24",
+    "song": "I Just Might",
+    "artist": "Bruno Mars"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-02-07",
+    "week": "2026-02-07",
+    "song": "Aperture",
+    "artist": "Harry Styles"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-02-14",
+    "week": "2026-02-14",
+    "song": "Choosin' Texas \" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-02-21",
+    "week": "2026-02-21",
+    "song": "DTMF",
+    "artist": "Bad Bunny"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-02-28",
+    "week": "2026-02-28",
+    "song": "Opalite",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-03-07",
+    "week": "2026-03-07",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-03-14",
+    "week": "2026-03-14",
+    "song": "I Just Might",
+    "artist": "Bruno Mars"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-03-21",
+    "week": "2026-03-21",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-04-04",
+    "week": "2026-04-04",
+    "song": "Swim",
+    "artist": "BTS"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-04-11",
+    "week": "2026-04-11",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-05-02",
+    "week": "2026-05-02",
+    "song": "Drop Dead",
+    "artist": "Olivia Rodrigo"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-05-09",
+    "week": "2026-05-09",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-05-30",
+    "week": "2026-05-30",
+    "song": "Janice STFU",
+    "artist": "Drake"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-06-13",
+    "week": "2026-06-13",
+    "song": "Hate That I Made You Love Me",
+    "artist": "Ariana Grande"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-06-20",
+    "week": "2026-06-20",
+    "song": "I Knew It, I Knew You",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-07-04",
+    "week": "2026-07-04",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-10-10",
+    "week": "2026-10-10",
+    "song": "Patient Zero",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-10-31",
+    "week": "2026-10-31",
+    "song": "Choosin' Texas\" †",
+    "artist": "Ella Langley"
+  },
+  {
+    "year": 2026,
+    "issue_date": "2026-12-12",
+    "week": "2026-12-12",
+    "song": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey"
+  }
+]

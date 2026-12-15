@@ -1,1 +1,114 @@
-[]
+[
+  {
+    "year": 1999,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-01-02",
+    "week": "1999-01-02",
+    "song": "I'm Your Angel",
+    "artist": "R. Kelly and Céline Dion"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-01-16",
+    "week": "1999-01-16",
+    "song": "Have You Ever?",
+    "artist": "Brandy"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-01-30",
+    "week": "1999-01-30",
+    "song": "...Baby One More Time",
+    "artist": "Britney Spears"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-02-13",
+    "week": "1999-02-13",
+    "song": "Angel of Mine",
+    "artist": "Monica"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-03-13",
+    "week": "1999-03-13",
+    "song": "Believe \" †",
+    "artist": "Cher"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-04-10",
+    "week": "1999-04-10",
+    "song": "No Scrubs",
+    "artist": "TLC"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-05-08",
+    "week": "1999-05-08",
+    "song": "Livin' la Vida Loca",
+    "artist": "Ricky Martin"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-06-12",
+    "week": "1999-06-12",
+    "song": "If You Had My Love",
+    "artist": "Jennifer Lopez"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-07-17",
+    "week": "1999-07-17",
+    "song": "Bills, Bills, Bills",
+    "artist": "Destiny's Child"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-07-24",
+    "week": "1999-07-24",
+    "song": "Wild Wild West",
+    "artist": "Will Smith featuring Dru Hill and Kool Moe Dee"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-07-31",
+    "week": "1999-07-31",
+    "song": "Genie in a Bottle",
+    "artist": "Christina Aguilera"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-09-04",
+    "week": "1999-09-04",
+    "song": "Bailamos",
+    "artist": "Enrique Iglesias"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-09-18",
+    "week": "1999-09-18",
+    "song": "Unpretty",
+    "artist": "TLC"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-10-09",
+    "week": "1999-10-09",
+    "song": "Heartbreaker",
+    "artist": "Mariah Carey featuring Jay-Z"
+  },
+  {
+    "year": 1999,
+    "issue_date": "1999-10-23",
+    "week": "1999-10-23",
+    "song": "Smooth",
+    "artist": "Santana featuring Rob Thomas"
+  }
+]

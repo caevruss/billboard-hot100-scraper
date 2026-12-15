@@ -1,1 +1,149 @@
-[]
+[
+  {
+    "year": 1960,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-01-04",
+    "week": "1960-01-04",
+    "song": "El Paso",
+    "artist": "Marty Robbins"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-01-18",
+    "week": "1960-01-18",
+    "song": "Running Bear",
+    "artist": "Johnny Preston"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-02-08",
+    "week": "1960-02-08",
+    "song": "Teen Angel",
+    "artist": "Mark Dinning"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-02-22",
+    "week": "1960-02-22",
+    "song": "Theme from A Summer Place",
+    "artist": "Percy Faith and his orchestra"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-04-25",
+    "week": "1960-04-25",
+    "song": "Stuck on You",
+    "artist": "Elvis Presley"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-05-23",
+    "week": "1960-05-23",
+    "song": "Cathy's Clown",
+    "artist": "The Everly Brothers"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-06-27",
+    "week": "1960-06-27",
+    "song": "Everybody's Somebody's Fool",
+    "artist": "Connie Francis"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-07-11",
+    "week": "1960-07-11",
+    "song": "Alley Oop",
+    "artist": "Hollywood Argyles"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-07-18",
+    "week": "1960-07-18",
+    "song": "I'm Sorry",
+    "artist": "Brenda Lee"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-08-08",
+    "week": "1960-08-08",
+    "song": "Itsy Bitsy Teenie Weenie Yellow Polkadot Bikini",
+    "artist": "Brian Hyland"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-08-15",
+    "week": "1960-08-15",
+    "song": "It's Now or Never",
+    "artist": "Elvis Presley"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-09-19",
+    "week": "1960-09-19",
+    "song": "The Twist",
+    "artist": "Chubby Checker"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-09-26",
+    "week": "1960-09-26",
+    "song": "My Heart Has a Mind of Its Own",
+    "artist": "Connie Francis"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-10-10",
+    "week": "1960-10-10",
+    "song": "Mr. Custer",
+    "artist": "Larry Verne"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-10-17",
+    "week": "1960-10-17",
+    "song": "Save the Last Dance for Me",
+    "artist": "The Drifters"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-10-24",
+    "week": "1960-10-24",
+    "song": "I Want to Be Wanted",
+    "artist": "Brenda Lee"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-10-31",
+    "week": "1960-10-31",
+    "song": "Save the Last Dance for Me",
+    "artist": "The Drifters"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-11-14",
+    "week": "1960-11-14",
+    "song": "Georgia on My Mind",
+    "artist": "Ray Charles"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-11-21",
+    "week": "1960-11-21",
+    "song": "Stay",
+    "artist": "Maurice Williams and the Zodiacs"
+  },
+  {
+    "year": 1960,
+    "issue_date": "1960-11-28",
+    "week": "1960-11-28",
+    "song": "Are You Lonesome Tonight?",
+    "artist": "Elvis Presley"
+  }
+]

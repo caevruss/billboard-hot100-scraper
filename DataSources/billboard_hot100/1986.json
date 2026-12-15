@@ -1,1 +1,226 @@
-[]
+[
+  {
+    "year": 1986,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-01-04",
+    "week": "1986-01-04",
+    "song": "Say You, Say Me",
+    "artist": "Lionel Richie"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-01-18",
+    "week": "1986-01-18",
+    "song": "That's What Friends Are For",
+    "artist": "Dionne and Friends [ c ]"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-02-15",
+    "week": "1986-02-15",
+    "song": "How Will I Know",
+    "artist": "Whitney Houston"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-03-01",
+    "week": "1986-03-01",
+    "song": "Kyrie",
+    "artist": "Mr. Mister"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-03-15",
+    "week": "1986-03-15",
+    "song": "Sara",
+    "artist": "Starship"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-03-22",
+    "week": "1986-03-22",
+    "song": "These Dreams",
+    "artist": "Heart"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-03-29",
+    "week": "1986-03-29",
+    "song": "Rock Me Amadeus",
+    "artist": "Falco"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-04-19",
+    "week": "1986-04-19",
+    "song": "Kiss",
+    "artist": "Prince and the Revolution"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-05-03",
+    "week": "1986-05-03",
+    "song": "Addicted to Love",
+    "artist": "Robert Palmer"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-05-10",
+    "week": "1986-05-10",
+    "song": "West End Girls",
+    "artist": "Pet Shop Boys"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-05-17",
+    "week": "1986-05-17",
+    "song": "Greatest Love of All",
+    "artist": "Whitney Houston"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-06-07",
+    "week": "1986-06-07",
+    "song": "Live to Tell",
+    "artist": "Madonna"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-06-14",
+    "week": "1986-06-14",
+    "song": "On My Own",
+    "artist": "Patti LaBelle and Michael McDonald"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-07-05",
+    "week": "1986-07-05",
+    "song": "There'll Be Sad Songs (To Make You Cry)",
+    "artist": "Billy Ocean"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-07-12",
+    "week": "1986-07-12",
+    "song": "Holding Back the Years",
+    "artist": "Simply Red"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-07-19",
+    "week": "1986-07-19",
+    "song": "Invisible Touch",
+    "artist": "Genesis"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-07-26",
+    "week": "1986-07-26",
+    "song": "Sledgehammer",
+    "artist": "Peter Gabriel"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-08-02",
+    "week": "1986-08-02",
+    "song": "Glory of Love",
+    "artist": "Peter Cetera"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-08-16",
+    "week": "1986-08-16",
+    "song": "Papa Don't Preach",
+    "artist": "Madonna"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-08-30",
+    "week": "1986-08-30",
+    "song": "Higher Love",
+    "artist": "Steve Winwood"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-09-06",
+    "week": "1986-09-06",
+    "song": "Venus",
+    "artist": "Bananarama"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-09-13",
+    "week": "1986-09-13",
+    "song": "Take My Breath Away",
+    "artist": "Berlin"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-09-20",
+    "week": "1986-09-20",
+    "song": "Stuck with You",
+    "artist": "Huey Lewis and the News"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-10-11",
+    "week": "1986-10-11",
+    "song": "When I Think of You",
+    "artist": "Janet Jackson"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-10-25",
+    "week": "1986-10-25",
+    "song": "True Colors",
+    "artist": "Cyndi Lauper"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-11-08",
+    "week": "1986-11-08",
+    "song": "Amanda",
+    "artist": "Boston"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-11-22",
+    "week": "1986-11-22",
+    "song": "Human",
+    "artist": "The Human League"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-11-29",
+    "week": "1986-11-29",
+    "song": "You Give Love a Bad Name",
+    "artist": "Bon Jovi"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-12-06",
+    "week": "1986-12-06",
+    "song": "The Next Time I Fall",
+    "artist": "Peter Cetera and Amy Grant"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-12-13",
+    "week": "1986-12-13",
+    "song": "The Way It Is",
+    "artist": "Bruce Hornsby & the Range"
+  },
+  {
+    "year": 1986,
+    "issue_date": "1986-12-20",
+    "week": "1986-12-20",
+    "song": "Walk Like an Egyptian",
+    "artist": "The Bangles"
+  }
+]

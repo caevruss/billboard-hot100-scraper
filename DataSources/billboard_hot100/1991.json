@@ -1,1 +1,198 @@
-[]
+[
+  {
+    "year": 1991,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-01-05",
+    "week": "1991-01-05",
+    "song": "Justify My Love",
+    "artist": "Madonna"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-01-19",
+    "week": "1991-01-19",
+    "song": "Love Will Never Do (Without You)",
+    "artist": "Janet Jackson"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-01-26",
+    "week": "1991-01-26",
+    "song": "The First Time",
+    "artist": "Surface"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-02-09",
+    "week": "1991-02-09",
+    "song": "Gonna Make You Sweat (Everybody Dance Now)",
+    "artist": "C+C Music Factory featuring Freedom Williams"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-02-23",
+    "week": "1991-02-23",
+    "song": "All the Man That I Need",
+    "artist": "Whitney Houston"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-03-09",
+    "week": "1991-03-09",
+    "song": "Someday",
+    "artist": "Mariah Carey"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-03-23",
+    "week": "1991-03-23",
+    "song": "One More Try",
+    "artist": "Timmy T"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-03-30",
+    "week": "1991-03-30",
+    "song": "Coming Out of the Dark",
+    "artist": "Gloria Estefan"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-04-13",
+    "week": "1991-04-13",
+    "song": "I've Been Thinking About You",
+    "artist": "Londonbeat"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-04-20",
+    "week": "1991-04-20",
+    "song": "You're in Love",
+    "artist": "Wilson Phillips"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-04-27",
+    "week": "1991-04-27",
+    "song": "Baby Baby",
+    "artist": "Amy Grant"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-05-11",
+    "week": "1991-05-11",
+    "song": "Joyride",
+    "artist": "Roxette"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-05-18",
+    "week": "1991-05-18",
+    "song": "I Like the Way (The Kissing Game)",
+    "artist": "Hi-Five"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-05-25",
+    "week": "1991-05-25",
+    "song": "I Don't Wanna Cry",
+    "artist": "Mariah Carey"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-06-08",
+    "week": "1991-06-08",
+    "song": "More Than Words",
+    "artist": "Extreme"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-06-15",
+    "week": "1991-06-15",
+    "song": "Rush Rush",
+    "artist": "Paula Abdul"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-07-20",
+    "week": "1991-07-20",
+    "song": "Unbelievable",
+    "artist": "EMF"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-07-27",
+    "week": "1991-07-27",
+    "song": "(Everything I Do) I Do It for You \" †",
+    "artist": "Bryan Adams"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-09-14",
+    "week": "1991-09-14",
+    "song": "The Promise of a New Day",
+    "artist": "Paula Abdul"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-09-21",
+    "week": "1991-09-21",
+    "song": "I Adore Mi Amor",
+    "artist": "Color Me Badd"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-10-05",
+    "week": "1991-10-05",
+    "song": "Good Vibrations",
+    "artist": "Marky Mark and the Funky Bunch featuring Loleatta Holloway"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-10-12",
+    "week": "1991-10-12",
+    "song": "Emotions",
+    "artist": "Mariah Carey"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-11-02",
+    "week": "1991-11-02",
+    "song": "Romantic",
+    "artist": "Karyn White"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-11-09",
+    "week": "1991-11-09",
+    "song": "Cream",
+    "artist": "Prince and the New Power Generation"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-11-23",
+    "week": "1991-11-23",
+    "song": "When a Man Loves a Woman",
+    "artist": "Michael Bolton"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-11-30",
+    "week": "1991-11-30",
+    "song": "Set Adrift on Memory Bliss",
+    "artist": "P.M. Dawn"
+  },
+  {
+    "year": 1991,
+    "issue_date": "1991-12-07",
+    "week": "1991-12-07",
+    "song": "Black or White",
+    "artist": "Michael Jackson"
+  }
+]

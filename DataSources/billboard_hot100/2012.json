@@ -1,1 +1,121 @@
-[]
+[
+  {
+    "year": 2012,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-01-07",
+    "week": "2012-01-07",
+    "song": "Sexy and I Know It",
+    "artist": "LMFAO"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-01-21",
+    "week": "2012-01-21",
+    "song": "We Found Love",
+    "artist": "Rihanna featuring Calvin Harris"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-02-04",
+    "week": "2012-02-04",
+    "song": "Set Fire to the Rain",
+    "artist": "Adele"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-02-18",
+    "week": "2012-02-18",
+    "song": "Stronger (What Doesn't Kill You)",
+    "artist": "Kelly Clarkson"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-03-03",
+    "week": "2012-03-03",
+    "song": "Part of Me",
+    "artist": "Katy Perry"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-03-10",
+    "week": "2012-03-10",
+    "song": "Stronger (What Doesn't Kill You)",
+    "artist": "Kelly Clarkson"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-03-17",
+    "week": "2012-03-17",
+    "song": "We Are Young",
+    "artist": "Fun featuring Janelle Monáe"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-04-28",
+    "week": "2012-04-28",
+    "song": "Somebody That I Used to Know \" †",
+    "artist": "Gotye featuring Kimbra"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-06-23",
+    "week": "2012-06-23",
+    "song": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-08-25",
+    "week": "2012-08-25",
+    "song": "Whistle",
+    "artist": "Flo Rida"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-09-01",
+    "week": "2012-09-01",
+    "song": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-09-15",
+    "week": "2012-09-15",
+    "song": "Whistle",
+    "artist": "Flo Rida"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-09-22",
+    "week": "2012-09-22",
+    "song": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-09-29",
+    "week": "2012-09-29",
+    "song": "One More Night",
+    "artist": "Maroon 5"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-12-01",
+    "week": "2012-12-01",
+    "song": "Diamonds",
+    "artist": "Rihanna"
+  },
+  {
+    "year": 2012,
+    "issue_date": "2012-12-22",
+    "week": "2012-12-22",
+    "song": "Locked Out of Heaven",
+    "artist": "Bruno Mars"
+  }
+]
