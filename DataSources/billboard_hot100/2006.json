@@ -1,1 +1,142 @@
-[]
+[
+  {
+    "year": 2006,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-01-07",
+    "week": "2006-01-07",
+    "song": "Don't Forget About Us",
+    "artist": "Mariah Carey"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-01-14",
+    "week": "2006-01-14",
+    "song": "Laffy Taffy",
+    "artist": "D4L"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-01-21",
+    "week": "2006-01-21",
+    "song": "Grillz",
+    "artist": "Nelly featuring Paul Wall , Ali & Gipp"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-02-04",
+    "week": "2006-02-04",
+    "song": "Check on It",
+    "artist": "Beyoncé featuring Slim Thug"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-03-11",
+    "week": "2006-03-11",
+    "song": "You're Beautiful",
+    "artist": "James Blunt"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-03-18",
+    "week": "2006-03-18",
+    "song": "So Sick",
+    "artist": "Ne-Yo"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-04-01",
+    "week": "2006-04-01",
+    "song": "Temperature",
+    "artist": "Sean Paul"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-04-08",
+    "week": "2006-04-08",
+    "song": "Bad Day \" †",
+    "artist": "Daniel Powter"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-05-13",
+    "week": "2006-05-13",
+    "song": "SOS",
+    "artist": "Rihanna"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-06-03",
+    "week": "2006-06-03",
+    "song": "Ridin",
+    "artist": "Chamillionaire featuring Krayzie Bone"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-06-17",
+    "week": "2006-06-17",
+    "song": "Hips Don't Lie",
+    "artist": "Shakira featuring Wyclef Jean"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-07-01",
+    "week": "2006-07-01",
+    "song": "Do I Make You Proud",
+    "artist": "Taylor Hicks"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-07-08",
+    "week": "2006-07-08",
+    "song": "Promiscuous",
+    "artist": "Nelly Furtado featuring Timbaland"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-08-19",
+    "week": "2006-08-19",
+    "song": "London Bridge",
+    "artist": "Fergie"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-09-09",
+    "week": "2006-09-09",
+    "song": "SexyBack",
+    "artist": "Justin Timberlake"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-10-28",
+    "week": "2006-10-28",
+    "song": "Money Maker",
+    "artist": "Ludacris featuring Pharrell"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-11-11",
+    "week": "2006-11-11",
+    "song": "My Love",
+    "artist": "Justin Timberlake featuring T.I."
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-12-02",
+    "week": "2006-12-02",
+    "song": "I Wanna Love You",
+    "artist": "Akon featuring Snoop Dogg"
+  },
+  {
+    "year": 2006,
+    "issue_date": "2006-12-16",
+    "week": "2006-12-16",
+    "song": "Irreplaceable",
+    "artist": "Beyoncé"
+  }
+]

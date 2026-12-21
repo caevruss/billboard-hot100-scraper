@@ -1,1 +1,79 @@
-[]
+[
+  {
+    "year": 2002,
+    "issue_date": null,
+    "week": null,
+    "song": "",
+    "artist": ""
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-01-05",
+    "week": "2002-01-05",
+    "song": "How You Remind Me \" †",
+    "artist": "Nickelback"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-01-19",
+    "week": "2002-01-19",
+    "song": "U Got It Bad",
+    "artist": "Usher"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-02-23",
+    "week": "2002-02-23",
+    "song": "Always on Time",
+    "artist": "Ja Rule featuring Ashanti"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-03-09",
+    "week": "2002-03-09",
+    "song": "Ain't It Funny (Murder Remix)",
+    "artist": "Jennifer Lopez featuring Ja Rule"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-04-20",
+    "week": "2002-04-20",
+    "song": "Foolish",
+    "artist": "Ashanti"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-06-29",
+    "week": "2002-06-29",
+    "song": "Hot in Herre",
+    "artist": "Nelly"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-08-17",
+    "week": "2002-08-17",
+    "song": "Dilemma",
+    "artist": "Nelly featuring Kelly Rowland"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-10-05",
+    "week": "2002-10-05",
+    "song": "A Moment Like This",
+    "artist": "Kelly Clarkson"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-10-19",
+    "week": "2002-10-19",
+    "song": "Dilemma",
+    "artist": "Nelly featuring Kelly Rowland"
+  },
+  {
+    "year": 2002,
+    "issue_date": "2002-11-09",
+    "week": "2002-11-09",
+    "song": "Lose Yourself",
+    "artist": "Eminem"
+  }
+]
